@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Europe AI Papers 2026</title>
+<meta property="og:title" content="Europe's 1,000 most cited AI papers of 2026"><meta property="og:image" content="https://trbf.github.io/ai-papers-europe-2026/map.png"><meta name="description" content="The 1,000 most cited arXiv computer-science papers of 2026 with a European first-author institution, with a source per row.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f4;--ink:#111;--mute:rgba(17,17,17,.55);--rule:rgba(17,17,17,.12);--card:#fff;--acc:#111}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#070707;--ink:#f4f4f2;--mute:rgba(244,244,242,.55);--rule:rgba(244,244,242,.14);--card:#111;--acc:#f4f4f2}}
+:root[data-theme="dark"]{--bg:#070707;--ink:#f4f4f2;--mute:rgba(244,244,242,.55);--rule:rgba(244,244,242,.14);--card:#111;--acc:#f4f4f2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;padding:32px 16px 64px;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto}
+.kicker{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.02;letter-spacing:-.03em;margin:10px 0 12px}
+.sub{color:var(--mute);font-size:17px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px}
+.card h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-family:"Space Mono",monospace;color:var(--mute);margin-bottom:10px}
+.card ul{list-style:none}.card li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid var(--rule);font-size:14px}.card li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.card li b{font-family:"Space Mono",monospace;font-weight:400}
+.method{font-size:14.5px;color:var(--ink);max-width:860px;margin:8px 0 28px} .method p{margin:8px 0} .method b{font-weight:600}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+input,select{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);min-width:0}
+input{flex:1 1 260px}
+.count{font-family:"Space Mono",monospace;font-size:12px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);cursor:pointer;white-space:nowrap;position:sticky;top:0;background:var(--bg)}
+td.n{font-family:"Space Mono",monospace;white-space:nowrap} td a{color:var(--ink)} td .org{color:var(--mute);font-size:13px;display:block}
+.tag{font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);border-radius:4px;padding:1px 5px;color:var(--mute);white-space:nowrap}
+.tbl{overflow-x:auto}
+.foot a{color:var(--ink)} .foot{margin-top:32px;line-height:1.8;font-family:"Space Mono",monospace;font-size:12px;color:var(--mute)}
+</style></head><body><div class="wrap">
+<div class="kicker">AI research · Europe · 2026 · data behind the post</div>
+<h1>Europe's 1,000 most cited AI papers of 2026</h1>
+<p class="sub">Every arXiv computer-science paper first posted in 2026 with a European first-author institution, ranked by OpenAlex citation count on 6 December 2026. One row per paper, one source link per row.</p>
+<div class="grid">
+<div class="card"><h2>By country</h2><ul><li><span>United Kingdom</span><b>270</b></li><li><span>Germany</span><b>245</b></li><li><span>Switzerland</span><b>119</b></li><li><span>France</span><b>72</b></li><li><span>Italy</span><b>47</b></li><li><span>Netherlands</span><b>44</b></li><li><span>Sweden</span><b>29</b></li><li><span>Spain</span><b>28</b></li><li><span>Austria</span><b>27</b></li><li><span>Belgium</span><b>15</b></li></ul></div>
+<div class="card"><h2>By city</h2><ul><li><span>London</span><b>96</b></li><li><span>Zurich</span><b>76</b></li><li><span>Munich</span><b>67</b></li><li><span>Oxford</span><b>53</b></li><li><span>Cambridge UK</span><b>42</b></li><li><span>Paris</span><b>31</b></li><li><span>Lausanne</span><b>29</b></li><li><span>Saarbrücken</span><b>25</b></li><li><span>Amsterdam</span><b>20</b></li><li><span>Berlin</span><b>19</b></li></ul></div>
+<div class="card"><h2>By institution</h2><ul><li><span>ETH Zurich</span><b>66</b></li><li><span>University of Oxford</span><b>49</b></li><li><span>University of Cambridge</span><b>41</b></li><li><span>University College London</span><b>30</b></li><li><span>EPFL</span><b>27</b></li><li><span>Technical University of Munich</span><b>23</b></li><li><span>Imperial College London</span><b>21</b></li><li><span>Munich Center for Machine Learning</span><b>16</b></li><li><span>Centre National de la Recherche Scientifique</span><b>15</b></li><li><span>University of Amsterdam</span><b>13</b></li></ul></div>
+</div>
+<div class="method">
+<p><b>Universe.</b> Papers first posted to arXiv in 2026 (arXiv id starting 26xx) and classified by OpenAlex in the Computer Science field. Not only cs.AI and cs.LG: the top topics in the 1,000 are LLMs (111), software engineering (57), image synthesis (53), adversarial robustness (53), AI ethics (50), multimodal ML (47), RL and robotics (40).</p>
+<p><b>Ranking.</b> OpenAlex <code>cited_by_count</code> as of 2026-12-06. Ties broken by earlier posting. The cut-off at rank 1,000 is 7 citations. Earlier papers have had longer to collect citations: January contributes 152 of the 1,000, April 145, May 128, September 126.</p>
+<p><b>Placement.</b> The first author's first-printed affiliation as resolved by OpenAlex, or the lab HQ for team-bylined reports. Dual affiliations go to whichever is printed first. Paris includes Palaiseau, Le Chesnay-Rocquencourt and Champs-sur-Marne; the same 25 km merge applied to every city does not change the top-four order.</p>
+<p><b>Checking.</b> The 50 most cited were checked against the arXiv page by hand (column <i>attribution</i> = verified, manual or fix), which moved papers from Sakana and Alibaba out of Europe and brought team-bylined reports with no listed institution in (Gemma 4, Ministral 3, TabPFN-3). Below that, attribution is OpenAlex's; spot checks put it wrong for roughly one paper in four at the individual level, in both directions.</p>
+<p><b>Known undercount.</b> OpenAlex matched no institution for several European startups, so their papers are not counted anywhere: Kyutai, PleIAs, Owkin, Raidium, Arkhn, Lexsi in Paris (9 papers above the cut-off), the UK AI Security Institute and others in London (8), two in Munich, one in Zurich. With those added: London 104, Zurich 77, Munich 69, Paris 66. Seven papers with ETH Zurich printed first were resolved to a co-author's employer abroad; with those, Zurich is 84.</p>
+</div>
+<div class="tools"><input id="q" type="search" placeholder="Search title, institution, city…"><select id="cc"><option value="">All countries</option><option value="GB">United Kingdom (270)</option><option value="DE">Germany (245)</option><option value="CH">Switzerland (119)</option><option value="FR">France (72)</option><option value="IT">Italy (47)</option><option value="NL">Netherlands (44)</option><option value="SE">Sweden (29)</option><option value="ES">Spain (28)</option><option value="AT">Austria (27)</option><option value="BE">Belgium (15)</option><option value="DK">Denmark (15)</option><option value="FI">Finland (13)</option><option value="PT">Portugal (12)</option><option value="LU">Luxembourg (9)</option><option value="GR">Greece (8)</option><option value="PL">Poland (8)</option><option value="NO">Norway (8)</option><option value="CZ">Czechia (8)</option><option value="IE">Ireland (5)</option><option value="EE">Estonia (5)</option><option value="SI">Slovenia (4)</option><option value="BG">Bulgaria (3)</option><option value="RO">Romania (2)</option><option value="CY">Cyprus (2)</option><option value="SK">Slovakia (1)</option><option value="UA">Ukraine (1)</option></select><span class="count" id="count"></span></div>
+<div class="tbl"><table><thead><tr><th data-k="rank">#</th><th data-k="title">Paper · lead institution</th><th data-k="city">City</th><th data-k="country">CC</th><th data-k="cites">Cites</th><th data-k="date">Posted</th><th>Check</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="foot">Download: <a href="papers.csv">papers.csv</a> · <a href="papers.json">papers.json</a> · <a href="map.png">map</a> · <a href="map-detailed.png">detailed map with leaderboard</a><br>Data: OpenAlex, arXiv. Map and post by Tudor-Florin Râpă-Bălan. Land on the map: Natural Earth.</div>
+</div>
+<script>
+let D=[],key='rank',dir=1;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){const q=document.getElementById('q').value.toLowerCase(),cc=document.getElementById('cc').value;
+ let r=D.filter(x=>(!cc||x.country===cc)&&(!q||(x.title+' '+x.lead_org+' '+x.city).toLowerCase().includes(q)));
+ r.sort((a,b)=>{let va=a[key],vb=b[key];if(key==='rank'||key==='cites'){va=+va;vb=+vb}return (va>vb?1:va<vb?-1:0)*dir});
+ document.getElementById('count').textContent=r.length+' of '+D.length+' papers';
+ document.getElementById('tb').innerHTML=r.map(x=>`<tr><td class="n">${x.rank}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${esc(x.title.replace(/\$/g,''))}</a><span class="org">${esc(x.lead_org)}</span></td><td>${esc(x.city)}</td><td class="n">${esc(x.country)}</td><td class="n">${x.cites}</td><td class="n">${esc(x.date)}</td><td><span class="tag">${x.attribution==='openalex'?'openalex':'by hand'}</span></td></tr>`).join('');}
+document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(key===k)dir=-dir;else{key=k;dir=k==='cites'?-1:1}render()});
+document.getElementById('q').oninput=render;document.getElementById('cc').onchange=render;
+fetch('papers.json').then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{document.getElementById('count').textContent='Could not load papers.json'});
+</script></body></html>
