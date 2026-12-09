@@ -1,0 +1,95 @@
+{
+ "slug": "europe-funding-2024-26",
+ "title": "European funding rounds 2024–26, by investor origin",
+ "headline": "The bigger the round, <em>the more American the money.</em>",
+ "summary": "7,169 European equity funding rounds announced from January 2024 to December 2026. 5,018 have at least one investor placed by headquarters country.",
+ "card": "Equity rounds with every investor placed by headquarters country.",
+ "topic": "Startup funding",
+ "geography": "Europe",
+ "period": "2024–2026",
+ "published": "2026-12-08",
+ "updated": "2026-12-09",
+ "version": "1.1",
+ "stats": [
+  {"value": "14%", "label": "of rounds under $5M have a US investor"},
+  {"value": "88%", "label": "of rounds of $1B and up do (14 of 16)"},
+  {"value": "58%", "label": "of rounds of $100M to $1B with a known lead are US-led"}
+ ],
+ "image": {"file": "image.png", "alt": "Dot chart: share of European funding rounds with a US investor rises from 14% under $5M to 88% above $1B"},
+ "summary_table": {
+  "file": "summary.csv", "title": "By round size",
+  "columns": [
+   {"key": "round_size", "label": "Round size"},
+   {"key": "rounds", "label": "Rounds", "fmt": "int"},
+   {"key": "share_with_us_investor", "label": "US investor in round", "fmt": "pct"},
+   {"key": "share_us_led", "label": "US-led", "fmt": "pct"},
+   {"key": "share_european_investors_only", "label": "European investors only", "fmt": "pct"}
+  ],
+  "note": "Rounds with at least one placed investor. US-led is a share of the rounds whose lead investor is placed."
+ },
+ "table": {
+  "placeholder": "Search company, investor, city…",
+  "search": ["company", "city", "investors", "stage"],
+  "filter": {"key": "country", "all": "All countries", "names": "country"},
+  "sort": {"key": "amount_usd", "dir": "desc"},
+  "page": 100,
+  "columns": [
+   {"key": "company", "label": "Company · investors", "type": "text", "link": "source_urls", "sub": "investors"},
+   {"key": "city", "label": "City", "type": "text"},
+   {"key": "country", "label": "CC", "type": "code"},
+   {"key": "date", "label": "Date", "type": "date"},
+   {"key": "stage", "label": "Stage", "type": "text"},
+   {"key": "amount_usd", "label": "Amount", "type": "usd"},
+   {"key": "has_us_investor", "label": "US investor", "type": "flag"},
+   {"key": "lead_us", "label": "US-led", "type": "flag"}
+  ]
+ },
+ "method": [
+  "8,622 funding announcements were collected from FinSMEs, EU-Startups, Tech.eu, Silicon Canals, ArcticStartup, UKTN and two open datasets. Each row links its sources.",
+  "Debt, grants, crowdfunding, acquisitions, duplicates and companies outside the EU, UK and EFTA were removed, leaving 7,169 equity rounds.",
+  "Investors are placed by headquarters country. A US fund investing from a London office counts as US.",
+  "The shares use the 5,018 rounds with at least one placed investor. US-led uses only rounds where the lead investor is placed."
+ ],
+ "caveats": [
+  "About half of investor mentions are placed. Unplaced investors and angels are left out, so the US shares are floors and the European-only share is a ceiling.",
+  "Rounds were extracted from articles by script. Roughly one row in five has an imperfect field; see the `quality_flags` column.",
+  "Germany and France are under-covered because their main funding trackers do not allow automated access.",
+  "Bigger rounds list more investors (about 4 under $5M, 7 above $100M), so part of the rise in the US-investor share is mechanical. The US-led share does not have that problem."
+ ],
+ "columns": [
+  {"name": "id", "type": "id", "description": "Round identifier, stable across versions."},
+  {"name": "company", "type": "string", "required": true, "description": "Company that raised the round."},
+  {"name": "city", "type": "string", "description": "Headquarters city as reported."},
+  {"name": "country", "type": "country", "required": true, "description": "Headquarters country."},
+  {"name": "date", "type": "date", "required": true, "description": "Announcement date; the publication date of the earliest source when the article gives none."},
+  {"name": "stage", "type": "string", "description": "Stage as reported, lower case. Empty when the source names none."},
+  {"name": "amount_usd", "type": "usd", "required": true, "description": "Round size in US dollars, converted at the rate of the announcement month."},
+  {"name": "investors", "type": "list", "description": "All investors named in the sources."},
+  {"name": "lead_investors", "type": "list", "description": "Investors the sources name as lead or co-lead."},
+  {"name": "investor_countries", "type": "countries", "description": "Headquarters countries of the placed investors. `EU` marks an EU institution such as the EIC Fund."},
+  {"name": "n_investors_placed", "type": "int", "required": true, "description": "Number of investors placed by country. Rounds with 0 are outside the shares."},
+  {"name": "has_us_investor", "type": "flag", "description": "1 if a placed investor is headquartered in the US. Empty when no investor is placed."},
+  {"name": "has_non_european_investor", "type": "flag", "description": "1 if a placed investor is headquartered outside the EU, UK and EFTA. Empty when no investor is placed."},
+  {"name": "lead_placed", "type": "flag", "required": true, "description": "1 if a lead investor is placed by country."},
+  {"name": "lead_us", "type": "flag", "description": "1 if a placed lead investor is headquartered in the US. Empty when no lead is placed."},
+  {"name": "quality_flags", "type": "string", "description": "Known problems with the row, separated by ` | `."},
+  {"name": "source_names", "type": "list", "description": "Outlets or datasets the row comes from."},
+  {"name": "source_urls", "type": "urls", "required": true, "description": "Links to the source articles or dataset entries."}
+ ],
+ "sources": [
+  {"name": "FinSMEs", "url": "https://www.finsmes.com/", "used_for": "Funding announcements", "terms": "Facts and links only"},
+  {"name": "EU-Startups", "url": "https://www.eu-startups.com/", "used_for": "Funding announcements", "terms": "Facts and links only"},
+  {"name": "Tech.eu", "url": "https://tech.eu/", "used_for": "Funding announcements and weekly recaps", "terms": "Facts and links only"},
+  {"name": "Silicon Canals", "url": "https://siliconcanals.com/", "used_for": "Funding announcements", "terms": "Facts and links only"},
+  {"name": "ArcticStartup", "url": "https://arcticstartup.com/", "used_for": "Nordic and Baltic announcements", "terms": "Facts and links only"},
+  {"name": "UKTN", "url": "https://www.uktech.news/", "used_for": "UK announcements", "terms": "Facts and links only"},
+  {"name": "Just Raised (Hugging Face: LoLwtf/startup_funding_rounds)", "url": "https://huggingface.co/datasets/LoLwtf/startup_funding_rounds", "used_for": "Additional rounds, snapshot 2026-11-20", "terms": "CC BY 4.0"},
+  {"name": "Fliar Radar (Hugging Face: fliarbi/global-startup-funding)", "url": "https://huggingface.co/datasets/fliarbi/global-startup-funding", "used_for": "Additional rounds, 25% sample released 2026-10-17", "terms": "CC BY-NC 4.0"},
+  {"name": "Wikidata, investor websites", "url": "https://www.wikidata.org/", "used_for": "Investor headquarters", "terms": "CC0 / public pages"}
+ ],
+ "licence": "Free to use with a link to this page. Rows taken from the Fliar Radar dataset carry its non-commercial licence (see `source_names`); each row otherwise states facts from the linked articles.",
+ "changelog": [
+  {"date": "2026-12-09", "version": "1.1", "note": "Standard format: `rounds.csv` became `data.csv`, `chart.png` became `image.png`; added `id`; countries as ISO codes; `hq_city`, `hq_country`, `round_date`, `amount_clean_usd`, `n_known`, `has_us`, `has_non_eu`, `lead_known` renamed; US flags are now empty instead of 0 when no investor is placed. No row or number changed."},
+  {"date": "2026-12-08", "version": "1.0", "note": "First release with the post."}
+ ]
+}

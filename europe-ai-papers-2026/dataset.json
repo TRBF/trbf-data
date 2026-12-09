@@ -1,0 +1,75 @@
+{
+ "slug": "europe-ai-papers-2026",
+ "title": "Europe's 1,000 most cited AI papers of 2026",
+ "headline": "The three peaks of <em>Europe's AI research.</em>",
+ "summary": "Every arXiv computer-science paper first posted in 2026 with a European first-author institution, ranked by OpenAlex citation count on 6 December 2026. One row per paper, one source link per row.",
+ "card": "arXiv computer-science papers with a European first-author institution, ranked by citations.",
+ "topic": "AI research",
+ "geography": "Europe",
+ "period": "2026",
+ "published": "2026-12-06",
+ "updated": "2026-12-09",
+ "version": "1.1",
+ "stats": [
+  {"value": "96", "label": "papers led from London, the most of any city"},
+  {"value": "76", "label": "from Zurich, 66 of them ETH Zurich"},
+  {"value": "67", "label": "from Munich. Paris with Saclay follows at 57"}
+ ],
+ "image": {"file": "image.png", "alt": "Contour map of Europe showing where the 1,000 most cited AI papers of 2026 were led from, with peaks at London, Zurich and Munich"},
+ "extra_files": [{"file": "image-detailed.png", "label": "detailed map with the top-ten leaderboard"}],
+ "breakdowns": [
+  {"title": "By city", "rows": [["London", "96"], ["Zurich", "76"], ["Munich", "67"], ["Paris, incl. Saclay", "57"], ["Oxford", "53"], ["Cambridge", "42"], ["Lausanne", "29"], ["Saarbrücken", "25"], ["Amsterdam", "20"], ["Berlin", "19"]]},
+  {"title": "By institution", "rows": [["ETH Zurich", "66"], ["University of Oxford", "49"], ["University of Cambridge", "41"], ["University College London", "30"], ["EPFL", "27"], ["Technical University of Munich", "23"], ["Imperial College London", "21"], ["Munich Center for Machine Learning", "16"], ["CNRS", "15"], ["University of Amsterdam", "13"]]}
+ ],
+ "table": {
+  "placeholder": "Search title, institution, city…",
+  "search": ["title", "lead_org", "city"],
+  "filter": {"key": "country", "all": "All countries", "names": "country"},
+  "sort": {"key": "rank", "dir": "asc"},
+  "page": 100,
+  "columns": [
+   {"key": "rank", "label": "#", "type": "code"},
+   {"key": "title", "label": "Paper · lead institution", "type": "text", "link": "source_url", "sub": "lead_org"},
+   {"key": "city", "label": "City", "type": "text"},
+   {"key": "country", "label": "CC", "type": "code"},
+   {"key": "cites", "label": "Cites", "type": "int"},
+   {"key": "date", "label": "Posted", "type": "date"},
+   {"key": "attribution", "label": "Check", "type": "tag", "map": {"openalex": "openalex", "verified": "by hand", "manual": "by hand", "dict": "by hand", "fix": "by hand"}}
+  ]
+ },
+ "method": [
+  "**Universe.** Papers first posted to arXiv in 2026 (arXiv id starting 26) and classified by OpenAlex in the Computer Science field. Not only cs.AI and cs.LG: the top topics in the 1,000 are LLMs (111), software engineering (57), image synthesis (53), adversarial robustness (53), AI ethics (50), multimodal ML (47), RL and robotics (40).",
+  "**Ranking.** OpenAlex `cited_by_count` as of 2026-12-06. Ties broken by earlier posting. The cut-off at rank 1,000 is 7 citations.",
+  "**Placement.** The first author's first-printed affiliation as resolved by OpenAlex, or the lab headquarters for team-bylined reports. Dual affiliations go to whichever is printed first. Paris includes Palaiseau, Le Chesnay-Rocquencourt and Champs-sur-Marne; the same 25 km merge applied to every city does not change the top-four order.",
+  "**Checking.** The 50 most cited were checked against the arXiv page by hand (`attribution` is verified, manual, dict or fix), which moved papers from Sakana and Alibaba out of Europe and brought team-bylined reports with no listed institution in (Gemma 4, Ministral 3, TabPFN-3)."
+ ],
+ "caveats": [
+  "Below the top 50, attribution is OpenAlex's. Spot checks put it wrong for roughly one paper in four at the individual level, in both directions.",
+  "Earlier papers have had longer to collect citations: January contributes 152 of the 1,000, April 145, May 128, September 126.",
+  "OpenAlex matched no institution for several European startups, so their papers are counted nowhere: Kyutai, PleIAs, Owkin, Raidium, Arkhn, Lexsi in Paris (9 papers above the cut-off), the UK AI Security Institute and others in London (8), two in Munich, one in Zurich. With those added: London 104, Zurich 77, Munich 69, Paris 66.",
+  "Seven papers with ETH Zurich printed first were resolved to a co-author's employer abroad; with those, Zurich is 84."
+ ],
+ "columns": [
+  {"name": "id", "type": "id", "description": "arXiv identifier, prefixed `arxiv:`."},
+  {"name": "rank", "type": "int", "required": true, "description": "Rank by citations among European-led papers, 1 to 1,000."},
+  {"name": "title", "type": "string", "required": true, "description": "Paper title."},
+  {"name": "lead_org", "type": "string", "required": true, "description": "Institution the paper is placed at."},
+  {"name": "city", "type": "string", "required": true, "description": "City of that institution."},
+  {"name": "country", "type": "country", "required": true, "description": "Country of that institution."},
+  {"name": "cites", "type": "int", "required": true, "description": "OpenAlex `cited_by_count` on 2026-12-06."},
+  {"name": "date", "type": "date", "required": true, "description": "Publication date as recorded by OpenAlex."},
+  {"name": "source_url", "type": "url", "required": true, "description": "The paper on arXiv."},
+  {"name": "attribution", "type": "enum", "values": ["openalex", "verified", "manual", "dict", "fix"], "required": true, "description": "How the institution was set: `openalex` is automatic; `verified`, `manual`, `dict` and `fix` were checked or set by hand."},
+  {"name": "confidence", "type": "enum", "values": ["high", "medium", "low"], "description": "Confidence of the hand check, where one was made."}
+ ],
+ "sources": [
+  {"name": "OpenAlex", "url": "https://openalex.org/", "used_for": "Citation counts, institutions, topics", "terms": "CC0"},
+  {"name": "arXiv", "url": "https://arxiv.org/", "used_for": "Papers and printed affiliations", "terms": "Metadata CC0"},
+  {"name": "Natural Earth", "url": "https://www.naturalearthdata.com/", "used_for": "Land and borders on the map", "terms": "Public domain"}
+ ],
+ "licence": "Free to use with a link to this page.",
+ "changelog": [
+  {"date": "2026-12-09", "version": "1.1", "note": "Standard format: `papers.csv` became `data.csv`, `map.png` became `image.png`, `map-detailed.png` became `image-detailed.png`; added `id`. No row or number changed."},
+  {"date": "2026-12-07", "version": "1.0", "note": "First release: table, CSV, JSON and maps."}
+ ]
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "slug": "europe-funding-2024-26",
+  "title": "European funding rounds 2024–26, by investor origin",
+  "headline": "The bigger the round, the more American the money.",
+  "summary": "7,169 European equity funding rounds announced from January 2024 to December 2026. 5,018 have at least one investor placed by headquarters country.",
+  "topic": "Startup funding",
+  "geography": "Europe",
+  "period": "2024–2026",
+  "rows": 7169,
+  "published": "2026-12-08",
+  "updated": "2026-12-09",
+  "version": "1.1",
+  "page": "https://trbf.github.io/trbf-data/europe-funding-2024-26/",
+  "csv": "https://trbf.github.io/trbf-data/europe-funding-2024-26/data.csv",
+  "json": "https://trbf.github.io/trbf-data/europe-funding-2024-26/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/europe-funding-2024-26/dataset.json"
+ },
+ {
+  "slug": "europe-ai-papers-2026",
+  "title": "Europe's 1,000 most cited AI papers of 2026",
+  "headline": "The three peaks of Europe's AI research.",
+  "summary": "Every arXiv computer-science paper first posted in 2026 with a European first-author institution, ranked by OpenAlex citation count on 6 December 2026. One row per paper, one source link per row.",
+  "topic": "AI research",
+  "geography": "Europe",
+  "period": "2026",
+  "rows": 1000,
+  "published": "2026-12-06",
+  "updated": "2026-12-09",
+  "version": "1.1",
+  "page": "https://trbf.github.io/trbf-data/europe-ai-papers-2026/",
+  "csv": "https://trbf.github.io/trbf-data/europe-ai-papers-2026/data.csv",
+  "json": "https://trbf.github.io/trbf-data/europe-ai-papers-2026/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/europe-ai-papers-2026/dataset.json"
+ }
+]

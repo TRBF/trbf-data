@@ -1,12 +1,37 @@
 # trbf-data
 
-Datasets behind my data posts. Each folder is one dataset with the table page, the raw CSV/JSON, and the method on the page.
+The data behind my posts. A source on every row, the method written out, one format everywhere.
 
 Site: https://trbf.github.io/trbf-data/
 
-| Dataset | Page | Data |
-|---|---|---|
-| European funding rounds 2024–26, by investor origin | [page](https://trbf.github.io/trbf-data/europe-funding-2024-26/) | [csv](europe-funding-2024-26/rounds.csv) · [summary](europe-funding-2024-26/summary.csv) |
-| Europe's 1,000 most cited AI papers of 2026 | [page](https://trbf.github.io/trbf-data/europe-ai-papers-2026/) | [csv](europe-ai-papers-2026/papers.csv) · [json](europe-ai-papers-2026/papers.json) |
+| Dataset | Rows | Updated | Page | Data |
+|---|---|---|---|---|
+| European funding rounds 2024–26, by investor origin | 7,169 | 2026-12-09 | [page](https://trbf.github.io/trbf-data/europe-funding-2024-26/) | [csv](europe-funding-2024-26/data.csv) · [json](europe-funding-2024-26/data.json) · [metadata](europe-funding-2024-26/dataset.json) |
+| Europe's 1,000 most cited AI papers of 2026 | 1,000 | 2026-12-09 | [page](https://trbf.github.io/trbf-data/europe-ai-papers-2026/) | [csv](europe-ai-papers-2026/data.csv) · [json](europe-ai-papers-2026/data.json) · [metadata](europe-ai-papers-2026/dataset.json) |
 
-Sources are named per dataset. Land on the maps: Natural Earth.
+## Format
+
+Every dataset is one folder with the same files, and `build.py` refuses to build if one of them breaks the rules.
+
+| File | What it is |
+|---|---|
+| `data.csv` | All rows. UTF-8, comma-separated, one header row. |
+| `data.json` | The same rows as a JSON array, numbers as numbers. Generated. |
+| `dataset.json` | Title, method, caveats, sources, changelog and a definition for every column. Written by hand. |
+| `summary.csv` | The aggregate table shown on the page, when there is one. |
+| `image.png` | The image from the post. |
+| `index.html`, `README.md` | The page and its plain-text twin. Generated. |
+
+Rules for `data.csv`:
+
+- Column names are `snake_case`. The first column is `id`, unique and stable across versions.
+- Dates are ISO 8601 (`2026-11-17`). Countries are ISO 3166-1 alpha-2 (`GB`); `EU` marks an EU institution.
+- Money is whole US dollars in a column ending `_usd`. Counts are integers.
+- Yes/no columns are `1`/`0`; empty means unknown, never "no".
+- Lists inside a cell are joined by `; `.
+- Every row carries at least one source URL.
+- A change to rows or columns gets a new version and a changelog line. Folder names are `region-topic-period` and never change once published.
+
+To add a dataset: create the folder, add `data.csv`, `image.png` and `dataset.json` (copy one from an existing folder), run `python3 build.py`.
+
+Tudor-Florin Râpă-Bălan

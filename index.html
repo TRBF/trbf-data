@@ -1,29 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>trbf-data</title>
-<meta name="description" content="Datasets behind Tudor-Florin Râpă-Bălan's data posts. Each one with a source per row and the method written out.">
+<title>trbf-data: the data behind the posts</title>
+<meta name="description" content="Datasets behind Tudor-Florin Râpă-Bălan's data posts. A source on every row, the method written out, one format everywhere.">
+<meta property="og:title" content="trbf-data: the data behind the posts"><meta property="og:description" content="Datasets behind Tudor-Florin Râpă-Bălan's data posts. A source on every row, the method written out, one format everywhere."><meta property="og:type" content="website"><meta property="og:url" content="https://trbf.github.io/trbf-data/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f6f6f4;--ink:#111;--mute:rgba(17,17,17,.55);--rule:rgba(17,17,17,.12);--card:#fff}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#070707;--ink:#f4f4f2;--mute:rgba(244,244,242,.55);--rule:rgba(244,244,242,.14);--card:#111}}
-:root[data-theme="dark"]{--bg:#070707;--ink:#f4f4f2;--mute:rgba(244,244,242,.55);--rule:rgba(244,244,242,.14);--card:#111}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;padding:32px 16px 64px;line-height:1.4}
-.wrap{max-width:900px;margin:0 auto}
-.kicker{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
-h1{font-size:clamp(28px,5vw,44px);line-height:1.02;letter-spacing:-.03em;margin:10px 0 12px}
-.sub{color:var(--mute);font-size:17px;max-width:640px;margin-bottom:28px}
-a.card{display:block;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:18px 20px;color:inherit;text-decoration:none;margin-bottom:14px}
-a.card:hover{border-color:var(--ink)}
-a.card h2{font-size:20px;letter-spacing:-.01em;margin-bottom:6px}
-a.card p{color:var(--mute);font-size:15px}
-a.card .m{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:10px}
-.foot{margin-top:40px;font-family:"Space Mono",monospace;font-size:12px;color:var(--mute)}
-</style></head><body><div class="wrap">
-<div class="kicker">trbf-data</div>
-<h1>Data behind the posts.</h1>
-<p class="sub">Every dataset here has a source per row and the method written out on the page, including what moves if you count differently.</p>
-<a class="card" href="europe-funding-2024-26/"><h2>European funding rounds 2024–26, by investor origin</h2><p>Equity rounds with investors placed by headquarters country. The share with a US investor rises from 14% under $5M to 88% above $1B.</p><div class="m">Dec 2026 · 7,169 rows · six tech outlets, two open datasets</div></a>
-<a class="card" href="europe-ai-papers-2026/"><h2>Europe’s 1,000 most cited AI papers of 2026</h2><p>arXiv computer-science papers first posted in 2026 with a European first-author institution, ranked by OpenAlex citations. Table, CSV, JSON and the relief map.</p><div class="m">Dec 2026 · 1,000 rows · OpenAlex, arXiv</div></a>
-<div class="foot">Tudor-Florin Râpă-Bălan · github.com/TRBF/trbf-data</div>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d0d0d'/%3E%3Ccircle cx='8' cy='8' r='3.5' fill='%23f4f4f2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head><body><div class="wrap">
+<nav class="top"><a class="home" href="">trbf-data</a><span><a href="#format">Format</a><a href="datasets.json">Catalogue</a><a href="https://github.com/TRBF/trbf-data">GitHub</a></span></nav>
+<header class="hero"><div class="kicker">Open data · 2 datasets · 8,169 rows</div>
+<h1>The data behind <em>the posts.</em></h1>
+<p class="sub">Each chart I post comes from a table you can download and check. A source on every row, the method and its weak points written out, and the same format in every folder.</p></header>
+<section><h2>Datasets</h2><div class="cards"><a class="card" href="europe-funding-2024-26/"><div class="thumb" style="background-image:url(europe-funding-2024-26/image.png)"></div><div class="b"><div class="kicker">Startup funding · Europe · 2024–2026</div><h3>The bigger the round, the more American the money.</h3><p>European funding rounds 2024–26, by investor origin. Equity rounds with every investor placed by headquarters country.</p><div class="meta"><span><b>7,169</b> rows</span><span>v<b>1.1</b></span><span>updated <b>2026-12-09</b></span></div></div></a><a class="card" href="europe-ai-papers-2026/"><div class="thumb" style="background-image:url(europe-ai-papers-2026/image.png)"></div><div class="b"><div class="kicker">AI research · Europe · 2026</div><h3>The three peaks of Europe&#x27;s AI research.</h3><p>Europe&#x27;s 1,000 most cited AI papers of 2026. arXiv computer-science papers with a European first-author institution, ranked by citations.</p><div class="meta"><span><b>1,000</b> rows</span><span>v<b>1.1</b></span><span>updated <b>2026-12-09</b></span></div></div></a></div></section>
+<section id="format"><h2>Format</h2><div class="three"><div><h3>Same files in every folder</h3><p><code>data.csv</code>, <code>data.json</code>, <code>dataset.json</code>, <code>image.png</code> and a page. Know one dataset and you know them all.</p></div><div><h3>Same conventions in every table</h3><p>An <code>id</code> first, ISO dates, ISO country codes, whole US dollars, 1/0 flags with empty for unknown, and a source URL on every row.</p></div><div><h3>Checked on every build</h3><p>A script validates each table against its column definitions before the pages are written. Changes get a version and a changelog line.</p></div></div><div class="btns" style="margin-top:26px"><a class="btn" href="datasets.json">datasets.json<small>machine-readable catalogue</small></a><a class="btn" href="https://github.com/TRBF/trbf-data#format">Full format rules</a></div></section>
+<div class="foot"><span>Tudor-Florin Râpă-Bălan</span><span>Built 2026-12-09 · <a href="https://github.com/TRBF/trbf-data">github.com/TRBF/trbf-data</a></span></div>
 </div></body></html>
