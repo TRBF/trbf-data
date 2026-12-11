@@ -1,0 +1,294 @@
+{
+ "slug": "europe-ai-research-vs-money-2024-26",
+ "title": "Europe's AI research vs AI venture money, by city, 2024–26",
+ "headline": "20% of Europe's top AI research. <em>4% of the AI money.</em>",
+ "summary": "2,684 equity rounds raised by European AI companies from January 2024 to December 2026, 2,418 of them placed in a city ($75bn), set against the cities that lead Europe's 1,000 most cited AI papers of 2026.",
+ "card": "AI funding rounds by city, set against where the top AI papers come from.",
+ "topic": "AI research and startup funding",
+ "geography": "Europe",
+ "period": "2024–2026",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "version": "1.0",
+ "stats": [
+  {
+   "value": "20%",
+   "label": "of Europe's 1,000 most cited AI papers are led from Zurich, Oxford, Cambridge and Lausanne"
+  },
+  {
+   "value": "4%",
+   "label": "of AI venture money went to companies in those four cities ($3.0bn, 134 rounds)"
+  },
+  {
+   "value": "52%",
+   "label": "went to London and Paris, which lead 15% of the papers"
+  }
+ ],
+ "image": {
+  "file": "image.png",
+  "alt": "Two isometric blocks: one $5bn round by Isomorphic Labs in London next to $3bn raised in 134 rounds by AI companies in Zurich, Oxford, Cambridge and Lausanne over three years"
+ },
+ "extra_files": [
+  {
+   "file": "carousel.pdf",
+   "label": "all seven slides of the post"
+  },
+  {
+   "file": "cities.csv",
+   "label": "papers and money for all 356 cities"
+  }
+ ],
+ "summary_table": {
+  "file": "summary.csv",
+  "title": "By city",
+  "columns": [
+   {
+    "key": "city",
+    "label": "City"
+   },
+   {
+    "key": "top_papers",
+    "label": "Papers",
+    "fmt": "int"
+   },
+   {
+    "key": "paper_share",
+    "label": "Share",
+    "fmt": "pct"
+   },
+   {
+    "key": "ai_money_usd",
+    "label": "AI money, USD",
+    "fmt": "int"
+   },
+   {
+    "key": "money_share",
+    "label": "Share",
+    "fmt": "pct"
+   }
+  ],
+  "note": "The 20 cities with the most top papers plus the 10 with the most money. Cities are metro areas (Paris includes Saclay, Munich includes Garching). Stockholm includes Neko Health ($960M, AI label debatable); without it, $2.8bn. All 356 cities are in `cities.csv`."
+ },
+ "table": {
+  "placeholder": "Search company, city, institution…",
+  "search": [
+   "company",
+   "city",
+   "metro",
+   "spinout_institution",
+   "stage"
+  ],
+  "filter": {
+   "key": "country",
+   "all": "All countries",
+   "names": "country"
+  },
+  "sort": {
+   "key": "amount_usd",
+   "dir": "desc"
+  },
+  "page": 100,
+  "columns": [
+   {
+    "key": "company",
+    "label": "Company · spinout of",
+    "type": "text",
+    "link": "source_urls",
+    "sub": "spinout_institution"
+   },
+   {
+    "key": "metro",
+    "label": "City",
+    "type": "text"
+   },
+   {
+    "key": "country",
+    "label": "CC",
+    "type": "code"
+   },
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "date"
+   },
+   {
+    "key": "stage",
+    "label": "Stage",
+    "type": "text"
+   },
+   {
+    "key": "amount_usd",
+    "label": "Amount",
+    "type": "usd"
+   },
+   {
+    "key": "is_spinout",
+    "label": "Spinout",
+    "type": "flag"
+   }
+  ]
+ },
+ "method": [
+  "Papers: [Europe's 1,000 most cited AI papers of 2026](https://trbf.github.io/trbf-data/europe-ai-papers-2026/), grouped by the city of the first author's institution. The top 50 were checked by hand; for Zurich, Oxford, Cambridge and Lausanne the author block of 175 more was read, and 13 list another affiliation first, so 20% is 18.7% on the strictest reading.",
+  "Money: the 7,169 equity rounds of [European funding rounds 2024–26](https://trbf.github.io/trbf-data/europe-funding-2024-26/). A company counts as AI if the article on any of its rounds describes it as AI: 2,700 rounds.",
+  "The largest 160 were checked row by row: 31 were removed (duplicates, debt, rumours, US companies), amounts and cities were corrected, and 15 rounds were added (13 university spinout rounds from separate spinout research, 2 found on the recheck). The `origin` column marks the added rows.",
+  "That leaves 2,684 rounds, $77bn. 2,418 have a known headquarters city ($75bn); shares of money use those. Money is counted where the company is headquartered, not where it was founded.",
+  "Counting spinouts of the four cities' universities that are headquartered elsewhere back at the home university raises 4% to 6.7%."
+ ],
+ "caveats": [
+  "German and Swiss coverage is thinner than UK coverage, so money in German and Swiss cities is a floor. Saarbrücken shows two rounds, both MONA AI, $6.5M in total; more may exist.",
+  "Rounds outside the largest 160 are as extracted from articles by script. Roughly one row in five has an imperfect field.",
+  "Without rounds of $1bn or more, London and Paris hold 39% of the money, not 52%.",
+  "The AI label follows how the sources describe the company. Neko Health (Stockholm, $960M) is the most debatable case; the post's Stockholm slide leaves it out, every total here includes it.",
+  "266 rounds have no known city and are outside the city shares."
+ ],
+ "columns": [
+  {
+   "name": "id",
+   "type": "id",
+   "description": "Round identifier. `R` ids match the funding-rounds dataset; `S` and `M` ids are rounds added here."
+  },
+  {
+   "name": "company",
+   "type": "string",
+   "required": true,
+   "description": "Company that raised the round."
+  },
+  {
+   "name": "city",
+   "type": "string",
+   "description": "Headquarters city, after corrections. Empty when unknown."
+  },
+  {
+   "name": "metro",
+   "type": "string",
+   "description": "Metro area the city is counted in (Saclay counts as Paris). Empty rows are outside the city shares."
+  },
+  {
+   "name": "country",
+   "type": "country",
+   "required": true,
+   "description": "Headquarters country."
+  },
+  {
+   "name": "date",
+   "type": "date",
+   "required": true,
+   "description": "Announcement date. Year or month only where the source gives no day."
+  },
+  {
+   "name": "stage",
+   "type": "string",
+   "description": "Stage as reported, lower case. Empty when the source names none."
+  },
+  {
+   "name": "amount_usd",
+   "type": "usd",
+   "required": true,
+   "description": "Round size in US dollars, after corrections."
+  },
+  {
+   "name": "described_as_ai",
+   "type": "flag",
+   "required": true,
+   "description": "1 if the sources for this round describe the company as AI; 0 if only another round of the same company does."
+  },
+  {
+   "name": "is_spinout",
+   "type": "flag",
+   "description": "1 if the company was identified as a university or research-lab spinout. Empty means not identified, not 'no'."
+  },
+  {
+   "name": "spinout_institution",
+   "type": "string",
+   "description": "Institution the company spun out of, where identified."
+  },
+  {
+   "name": "origin",
+   "type": "enum",
+   "values": [
+    "funding table",
+    "added: spinout research",
+    "added: recheck 2026-12-11"
+   ],
+   "required": true,
+   "description": "Where the row comes from."
+  },
+  {
+   "name": "source_urls",
+   "type": "urls",
+   "required": true,
+   "description": "Links to the source articles, reports or company pages."
+  }
+ ],
+ "sources": [
+  {
+   "name": "FinSMEs",
+   "url": "https://www.finsmes.com/",
+   "used_for": "Funding announcements",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "EU-Startups",
+   "url": "https://www.eu-startups.com/",
+   "used_for": "Funding announcements",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Tech.eu",
+   "url": "https://tech.eu/",
+   "used_for": "Funding announcements and weekly recaps",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Silicon Canals",
+   "url": "https://siliconcanals.com/",
+   "used_for": "Funding announcements",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "ArcticStartup",
+   "url": "https://arcticstartup.com/",
+   "used_for": "Nordic and Baltic announcements",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "UKTN",
+   "url": "https://www.uktech.news/",
+   "used_for": "UK announcements",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Just Raised (Hugging Face: LoLwtf/startup_funding_rounds)",
+   "url": "https://huggingface.co/datasets/LoLwtf/startup_funding_rounds",
+   "used_for": "Additional rounds, snapshot 2026-11-20",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "name": "Fliar Radar (Hugging Face: fliarbi/global-startup-funding)",
+   "url": "https://huggingface.co/datasets/fliarbi/global-startup-funding",
+   "used_for": "Additional rounds, 25% sample released 2026-10-17",
+   "terms": "CC BY-NC 4.0"
+  },
+  {
+   "name": "Swiss Venture Capital Report (SECA / startupticker.ch)",
+   "url": "https://www.seca.ch/",
+   "used_for": "Swiss spinout rounds added here",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "OpenAlex",
+   "url": "https://openalex.org/",
+   "used_for": "Paper citations and institutions",
+   "terms": "CC0"
+  }
+ ],
+ "licence": "Free to use with a link to this page. Rows taken from the Fliar Radar dataset carry its non-commercial licence; each row otherwise states facts from the linked articles.",
+ "changelog": [
+  {
+   "date": "2026-12-11",
+   "version": "1.0",
+   "note": "First release with the post."
+  }
+ ]
+}

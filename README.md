@@ -6,6 +6,7 @@ Site: https://trbf.github.io/trbf-data/
 
 | Dataset | Rows | Updated | Page | Data |
 |---|---|---|---|---|
+| Europe's AI research vs AI venture money, by city, 2024–26 | 2,684 | 2026-12-11 | [page](https://trbf.github.io/trbf-data/europe-ai-research-vs-money-2024-26/) | [csv](europe-ai-research-vs-money-2024-26/data.csv) · [json](europe-ai-research-vs-money-2024-26/data.json) · [metadata](europe-ai-research-vs-money-2024-26/dataset.json) |
 | European funding rounds 2024–26, by investor origin | 7,169 | 2026-12-09 | [page](https://trbf.github.io/trbf-data/europe-funding-2024-26/) | [csv](europe-funding-2024-26/data.csv) · [json](europe-funding-2024-26/data.json) · [metadata](europe-funding-2024-26/dataset.json) |
 | Europe's 1,000 most cited AI papers of 2026 | 1,000 | 2026-12-09 | [page](https://trbf.github.io/trbf-data/europe-ai-papers-2026/) | [csv](europe-ai-papers-2026/data.csv) · [json](europe-ai-papers-2026/data.json) · [metadata](europe-ai-papers-2026/dataset.json) |
 

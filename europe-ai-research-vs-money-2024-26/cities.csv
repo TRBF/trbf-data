@@ -1,0 +1,357 @@
+id,city,top_papers,paper_share,ai_rounds,ai_money_usd,money_share
+london,London,96,9.6,532,27004855137,36.2
+zurich,Zurich,76,7.6,70,1008374902,1.4
+munich,Munich,67,6.7,75,5112358380,6.9
+paris,Paris,57,5.7,186,11611450312,15.6
+oxford,Oxford,53,5.3,16,477168690,0.6
+cambridge,Cambridge,42,4.2,34,1064891410,1.4
+lausanne,Lausanne,29,2.9,14,439486203,0.6
+saarbrucken,Saarbrücken,25,2.5,2,6476840,0.01
+berlin,Berlin,22,2.2,139,2997708532,4.0
+amsterdam,Amsterdam,20,2.0,79,2097938320,2.8
+vienna,Vienna,14,1.4,26,274952194,0.4
+edinburgh,Edinburgh,13,1.3,14,145721689,0.2
+stuttgart,Stuttgart,12,1.2,6,309342126,0.4
+freiburg,Freiburg,11,1.1,4,312705529,0.4
+darmstadt,Darmstadt,10,1.0,4,53746810,0.07
+stockholm,Stockholm,9,0.9,109,3718985743,5.0
+lisbon,Lisbon,9,0.9,14,1291726111,1.7
+copenhagen,Copenhagen,9,0.9,80,804796497,1.1
+madrid,Madrid,9,0.9,42,626673770,0.8
+tubingen,Tübingen,9,0.9,1,3453968,0.01
+luxembourg,Luxembourg,9,0.9,0,0,0.00
+barcelona,Barcelona,8,0.8,57,1146232486,1.5
+bristol,Bristol,8,0.8,6,42985548,0.06
+eindhoven,Eindhoven,7,0.7,10,604270568,0.8
+milan,Milan,7,0.7,42,352313014,0.5
+gothenburg,Gothenburg,7,0.7,9,48821310,0.07
+manchester,Manchester,7,0.7,14,47882663,0.06
+liverpool,Liverpool,7,0.7,3,11670486,0.02
+kaiserslautern,Kaiserslautern,7,0.7,0,0,0.00
+helsinki,Helsinki,6,0.6,62,786730212,1.1
+karlsruhe,Karlsruhe,6,0.6,4,56704533,0.08
+wurzburg,Würzburg,6,0.6,1,11558318,0.01
+guildford,Guildford,6,0.6,1,2542202,0.00
+trento,Trento,6,0.6,0,0,0.00
+ghent,Ghent,5,0.5,39,691121740,0.9
+rome,Rome,5,0.5,10,413866120,0.6
+brussels,Brussels,5,0.5,7,50234543,0.07
+heidelberg,Heidelberg,5,0.5,5,41531503,0.06
+innsbruck,Innsbruck,5,0.5,1,12216600,0.02
+pisa,Pisa,5,0.5,1,2920000,0.00
+bonn,Bonn,5,0.5,2,2528859,0.00
+glasgow,Glasgow,5,0.5,1,952000,0.00
+dublin,Dublin,4,0.4,48,679261994,0.9
+prague,Prague,4,0.4,26,663654266,0.9
+cologne,Cologne,4,0.4,15,435964920,0.6
+tallinn,Tallinn,4,0.4,37,392041508,0.5
+oslo,Oslo,4,0.4,35,180625500,0.2
+warsaw,Warsaw,4,0.4,23,177780071,0.2
+linz,Linz,4,0.4,3,102876240,0.1
+lyon,Lyon,4,0.4,7,95631362,0.1
+oulu,Oulu,4,0.4,5,72137811,0.10
+aachen,Aachen,4,0.4,4,52176682,0.07
+ljubljana,Ljubljana,4,0.4,2,48406819,0.07
+athens,Athens,4,0.4,3,33323739,0.04
+birmingham,Birmingham,4,0.4,4,25254445,0.03
+utrecht,Utrecht,4,0.4,6,15318223,0.02
+leiden,Leiden,4,0.4,3,9926624,0.01
+turin,Turin,4,0.4,3,5240309,0.01
+warwick,Warwick,4,0.4,1,2648940,0.00
+hannover,Hannover,4,0.4,0,0,0.00
+nottingham,Nottingham,4,0.4,0,0,0.00
+trieste,Trieste,4,0.4,0,0,0.00
+dresden,Dresden,3,0.3,5,215963578,0.3
+trondheim,Trondheim,3,0.3,3,52762105,0.07
+sofia,Sofia,3,0.3,6,14953477,0.02
+bochum,Bochum,3,0.3,2,11453587,0.01
+sheffield,Sheffield,3,0.3,3,10558349,0.01
+modena,Modena,3,0.3,2,9075002,0.01
+lugano,Lugano,3,0.3,2,3161475,0.00
+basel,Basel,3,0.3,1,1906372,0.00
+brno,Brno,3,0.3,1,1156020,0.00
+bamberg,Bamberg,3,0.3,0,0,0.00
+gottingen,Göttingen,3,0.3,0,0,0.00
+leicester,Leicester,3,0.3,0,0,0.00
+logrono,Logroño,3,0.3,0,0,0.00
+martigny-combe,Martigny-Combe,3,0.3,0,0,0.00
+nuremberg,Nuremberg,3,0.3,0,0,0.00
+regensburg,Regensburg,3,0.3,0,0,0.00
+valencia,Valencia,2,0.2,10,287762987,0.4
+antwerp,Antwerp,2,0.2,11,75861408,0.1
+grenoble,Grenoble,2,0.2,3,75380720,0.1
+groningen,Groningen,2,0.2,2,60607977,0.08
+aarhus,Aarhus,2,0.2,9,57348885,0.08
+porto,Porto,2,0.2,4,51490263,0.07
+bilbao,Bilbao,2,0.2,3,23329860,0.03
+leeds,Leeds,2,0.2,2,22790587,0.03
+frankfurt,Frankfurt,2,0.2,4,19901939,0.03
+nijmegen,Nijmegen,2,0.2,1,14000000,0.02
+aalborg,Aalborg,2,0.2,1,7443511,0.01
+odense,Odense,2,0.2,2,6496548,0.01
+lund,Lund,2,0.2,4,6227709,0.01
+delft,Delft,2,0.2,2,4566371,0.01
+leipzig,Leipzig,2,0.2,2,3644007,0.01
+naples,Naples,2,0.2,1,3338836,0.00
+turku,Turku,2,0.2,1,2604385,0.00
+bielefeld,Bielefeld,2,0.2,1,1163143,0.00
+catania,Catania,2,0.2,0,0,0.00
+clausthal-zellerfeld,Clausthal-Zellerfeld,2,0.2,0,0,0.00
+genoa,Genoa,2,0.2,0,0,0.00
+graz,Graz,2,0.2,0,0,0.00
+heraklion,Heraklion,2,0.2,0,0,0.00
+karlskrona,Karlskrona,2,0.2,0,0,0.00
+mons,Mons,2,0.2,0,0,0.00
+nicosia,Nicosia,2,0.2,0,0,0.00
+saint-gallen,Saint Gallen,2,0.2,0,0,0.00
+sophia-antipolis,Sophia Antipolis,2,0.2,0,0,0.00
+southampton,Southampton,2,0.2,0,0,0.00
+uppsala,Uppsala,2,0.2,0,0,0.00
+wroclaw,Wroclaw,2,0.2,0,0,0.00
+orebro,Örebro,2,0.2,0,0,0.00
+san-sebastian,San Sebastián,1,0.1,3,812180500,1.1
+mannheim,Mannheim,1,0.1,3,223140217,0.3
+hamburg,Hamburg,1,0.1,17,196160466,0.3
+geneva,Geneva,1,0.1,6,192132107,0.3
+dusseldorf,Düsseldorf,1,0.1,7,144015587,0.2
+belfast,Belfast,1,0.1,8,138655763,0.2
+toulouse,Toulouse,1,0.1,3,87621617,0.1
+leuven,Leuven,1,0.1,7,67530602,0.09
+bucharest,Bucharest,1,0.1,5,57889331,0.08
+bremen,Bremen,1,0.1,1,40000000,0.05
+bratislava,Bratislava,1,0.1,2,28545257,0.04
+cardiff,Cardiff,1,0.1,3,17985739,0.02
+krakow,Kraków,1,0.1,3,16935430,0.02
+bordeaux,Bordeaux,1,0.1,3,12322669,0.02
+padua,Padua,1,0.1,1,8138400,0.01
+linkoping,Linköping,1,0.1,1,7301926,0.01
+osnabruck,Osnabrück,1,0.1,2,5013517,0.01
+bergen,Bergen,1,0.1,1,4289445,0.01
+dundee,Dundee,1,0.1,1,3810000,0.01
+middlesbrough,Middlesbrough,1,0.1,1,3506036,0.01
+joensuu,Joensuu,1,0.1,1,2550481,0.00
+breda,Breda,1,0.1,1,1744714,0.00
+bologna,Bologna,1,0.1,1,1733748,0.00
+tartu,Tartu,1,0.1,1,1163143,0.00
+ostrava,Ostrava,1,0.1,1,520625,0.00
+a-coruna,A Coruña,1,0.1,0,0,0.00
+amiens,Amiens,1,0.1,0,0,0.00
+avignon,Avignon,1,0.1,0,0,0.00
+bari,Bari,1,0.1,0,0,0.00
+braunschweig,Braunschweig,1,0.1,0,0,0.00
+bremerhaven,Bremerhaven,1,0.1,0,0,0.00
+brighton,Brighton,1,0.1,0,0,0.00
+cagliari,Cagliari,1,0.1,0,0,0.00
+chania,Chania,1,0.1,0,0,0.00
+chemnitz,Chemnitz,1,0.1,0,0,0.00
+cherkasy,Cherkasy,1,0.1,0,0,0.00
+craiova,Craiova,1,0.1,0,0,0.00
+crawley,Crawley,1,0.1,0,0,0.00
+deggendorf,Deggendorf,1,0.1,0,0,0.00
+dijon,Dijon,1,0.1,0,0,0.00
+durham,Durham,1,0.1,0,0,0.00
+erlangen,Erlangen,1,0.1,0,0,0.00
+flawil,Flawil,1,0.1,0,0,0.00
+hagen,Hagen,1,0.1,0,0,0.00
+halle,Halle,1,0.1,0,0,0.00
+hatfield,Hatfield,1,0.1,0,0,0.00
+heilbronn,Heilbronn,1,0.1,0,0,0.00
+ilmenau,Ilmenau,1,0.1,0,0,0.00
+ingolstadt,Ingolstadt,1,0.1,0,0,0.00
+jena,Jena,1,0.1,0,0,0.00
+jonkoping,Jönköping,1,0.1,0,0,0.00
+karlstad,Karlstad,1,0.1,0,0,0.00
+kiel,Kiel,1,0.1,0,0,0.00
+klagenfurt,Klagenfurt,1,0.1,0,0,0.00
+lancaster,Lancaster,1,0.1,0,0,0.00
+leoben,Leoben,1,0.1,0,0,0.00
+limerick,Limerick,1,0.1,0,0,0.00
+lulea,Luleå,1,0.1,0,0,0.00
+nancy,Nancy,1,0.1,0,0,0.00
+newcastle-upon-tyne,Newcastle upon Tyne,1,0.1,0,0,0.00
+oldenburg,Oldenburg,1,0.1,0,0,0.00
+palma,Palma,1,0.1,0,0,0.00
+passau,Passau,1,0.1,0,0,0.00
+patras,Patras,1,0.1,0,0,0.00
+pavia,Pavia,1,0.1,0,0,0.00
+poole,Poole,1,0.1,0,0,0.00
+potenza,Potenza,1,0.1,0,0,0.00
+tilburg,Tilburg,1,0.1,0,0,0.00
+torun,Torun,1,0.1,0,0,0.00
+trier,Trier,1,0.1,0,0,0.00
+umea,Umeå,1,0.1,0,0,0.00
+venice,Venice,1,0.1,0,0,0.00
+viana-do-castelo,Viana do Castelo,1,0.1,0,0,0.00
+vigo,Vigo,1,0.1,0,0,0.00
+villers-les-nancy,Villers-lès-Nancy,1,0.1,0,0,0.00
+wageningen,Wageningen,1,0.1,0,0,0.00
+weimar,Weimar,1,0.1,0,0,0.00
+winterthur,Winterthur,1,0.1,0,0,0.00
+wolfsburg,Wolfsburg,1,0.1,0,0,0.00
+metzingen,Metzingen,0,0.0,2,1204244727,1.6
+san-francisco,San Francisco,0,0.0,14,397344452,0.5
+new-york,New York,0,0.0,13,386575355,0.5
+reading,Reading,0,0.0,1,346718844,0.5
+vilnius,Vilnius,0,0.0,33,160119709,0.2
+zug,Zug,0,0.0,6,109154895,0.1
+nyc-and-london,NYC and London,0,0.0,4,105000000,0.1
+yverdon-les-bains,Yverdon-Les-Bains,0,0.0,1,105000000,0.1
+moss,Moss,0,0.0,1,99236741,0.1
+ramsey,Ramsey,0,0.0,1,76000000,0.1
+toronto,Toronto,0,0.0,1,70000000,0.09
+larnaca,Larnaca,0,0.0,1,67000000,0.09
+nyc-and-paris,NYC- and Paris,0,0.0,4,65500000,0.09
+reykjavik,Reykjavík,0,0.0,6,55151838,0.07
+austin,Austin,0,0.0,1,50674293,0.07
+boston,Boston,0,0.0,1,50000000,0.07
+malmo,Malmö,0,0.0,6,43261718,0.06
+los-angeles,Los Angeles,0,0.0,3,42074501,0.06
+barlassina,Barlassina,0,0.0,1,40000000,0.05
+veldhoven,Veldhoven,0,0.0,1,40000000,0.05
+biot,Biot,0,0.0,1,39331529,0.05
+molde,Molde,0,0.0,1,35000000,0.05
+ioannina,Ioannina,0,0.0,1,32360495,0.04
+alverca-do-ribatejo,Alverca do Ribatejo,0,0.0,1,31364455,0.04
+rennes,Rennes,0,0.0,2,30926395,0.04
+munster,Münster,0,0.0,4,30147738,0.04
+gcc-and-london,GCC- and London,0,0.0,1,30000000,0.04
+london-uk,London UK,0,0.0,1,30000000,0.04
+new-york-and-london,New York- and London,0,0.0,1,30000000,0.04
+pescara,Pescara,0,0.0,2,29322922,0.04
+rijswijk,Rijswijk,0,0.0,2,28046538,0.04
+tampere,Tampere,0,0.0,4,25535347,0.03
+laussane,Laussane,0,0.0,1,23464455,0.03
+budapest,Budapest,0,0.0,7,23004792,0.03
+gallarate,Gallarate,0,0.0,1,22710000,0.03
+montpellier,Montpellier,0,0.0,1,22556095,0.03
+schwyz,Schwyz,0,0.0,1,22291232,0.03
+woodbridge,Woodbridge,0,0.0,1,20012997,0.03
+pfaffikon,Pfäffikon,0,0.0,1,18548952,0.03
+coimbra,Coimbra,0,0.0,1,18085229,0.02
+arnhem,Arnhem,0,0.0,2,17239286,0.02
+mont-saint-guibert,Mont-Saint-Guibert,0,0.0,1,16628031,0.02
+nyc,NYC,0,0.0,1,16000000,0.02
+stavanger,Stavanger,0,0.0,1,15997311,0.02
+cork,Cork,0,0.0,2,15508796,0.02
+altrincham,Altrincham,0,0.0,2,15397341,0.02
+bretigny-sur-orge,Brétigny-sur-Orge,0,0.0,1,14500000,0.02
+augsburg,Augsburg,0,0.0,1,14437800,0.02
+paderborn,Paderborn,0,0.0,2,14022714,0.02
+helsingborg,Helsingborg,0,0.0,5,14020530,0.02
+caserta,Caserta,0,0.0,2,14000000,0.02
+the-hague,The Hague,0,0.0,6,13751902,0.02
+tallin,Tallin,0,0.0,2,13048666,0.02
+frankfurt-am-main,Frankfurt am Main,0,0.0,1,13006345,0.02
+campbell,Campbell,0,0.0,1,13000000,0.02
+contentlockr-leiria,Contentlockr Leiria,0,0.0,1,12905450,0.02
+riga,Riga,0,0.0,5,12789239,0.02
+zagreb,Zagreb,0,0.0,2,12716250,0.02
+miami,Miami,0,0.0,1,12700000,0.02
+newcastle,Newcastle,0,0.0,3,12215812,0.02
+sandy,Sandy,0,0.0,1,12000000,0.02
+france-paris,"France, Paris",0,0.0,1,11900000,0.02
+verona,Verona,0,0.0,1,11708714,0.02
+kassel,Kassel,0,0.0,1,11516190,0.01
+pessac,Pessac,0,0.0,1,11028472,0.01
+bern,Bern,0,0.0,2,10985482,0.01
+oxfordshire,Oxfordshire,0,0.0,1,10830299,0.01
+woking,Woking,0,0.0,1,10356915,0.01
+manno,Manno,0,0.0,3,10034182,0.01
+nyc-and-amsterdam,NYC and Amsterdam,0,0.0,1,10000000,0.01
+soest,Soest,0,0.0,1,10000000,0.01
+ruislip,Ruislip,0,0.0,2,9228449,0.01
+hyvinkaa,Hyvinkaa,0,0.0,1,8929320,0.01
+oviedo,Oviedo,0,0.0,2,8761066,0.01
+hessen,Hessen,0,0.0,1,8504114,0.01
+borken,Borken,0,0.0,2,8337114,0.01
+reggio-emilia,Reggio Emilia,0,0.0,1,8297643,0.01
+marseille,Marseille,0,0.0,1,8100000,0.01
+tipperary,Tipperary,0,0.0,1,7600000,0.01
+epsoo,Epsoo,0,0.0,1,7400000,0.01
+galway,Galway,0,0.0,1,7140904,0.01
+malaga,Málaga,0,0.0,2,7102622,0.01
+rotterdam,Rotterdam,0,0.0,7,7075534,0.01
+jointly,Jointly,0,0.0,1,7005586,0.01
+tel-aviv,Tel Aviv,0,0.0,1,7000000,0.01
+norwich,Norwich,0,0.0,2,6405590,0.01
+cesena,Cesena,0,0.0,1,5838435,0.01
+contentlockr-berlin,Contentlockr Berlin,0,0.0,1,5780100,0.01
+gent,Gent,0,0.0,1,5606975,0.01
+carlsbad,Carlsbad,0,0.0,1,5500000,0.01
+bressanone,Bressanone,0,0.0,1,5403405,0.01
+salt-lake-city,Salt Lake City,0,0.0,1,5000000,0.01
+gliwice,Gliwice,0,0.0,1,4951103,0.01
+frederiksberg,Frederiksberg,0,0.0,1,4729580,0.01
+partille,Partille,0,0.0,1,4637238,0.01
+vorarlberg,Vorarlberg,0,0.0,1,4566991,0.01
+deventer,Deventer,0,0.0,1,4419565,0.01
+berkeley,Berkeley,0,0.0,1,4300000,0.01
+berlin-germay,"Berlin, Germay",0,0.0,1,4275810,0.01
+puglia,Puglia,0,0.0,1,4200000,0.01
+san-francisco-ca,"San Francisco, CA",0,0.0,1,4200000,0.01
+kristiansund,Kristiansund,0,0.0,1,3721756,0.01
+enschede,Enschede,0,0.0,1,3623805,0.01
+york,York,0,0.0,2,3604629,0.01
+milano,Milano,0,0.0,1,3521471,0.01
+putignano,Putignano,0,0.0,1,3489130,0.01
+contentlockr-amstelveen,Contentlockr Amstelveen,0,0.0,1,3402346,0.01
+parma,Parma,0,0.0,1,3339000,0.00
+antony,Antony,0,0.0,1,3271304,0.00
+baar,Baar,0,0.0,1,3271304,0.00
+lierde,Lierde,0,0.0,1,3242043,0.00
+groningen-and-utrecht,Groningen and Utrecht,0,0.0,1,3097787,0.00
+brighton-and-hove,Brighton And Hove,0,0.0,1,3000000,0.00
+almeria,Almería,0,0.0,1,2955988,0.00
+salford,Salford,0,0.0,1,2758218,0.00
+contentlockr-leeuwarden,Contentlockr Leeuwarden,0,0.0,1,2675000,0.00
+exeter,Exeter,0,0.0,1,2652381,0.00
+cantu,Cantù,0,0.0,1,2643146,0.00
+brookline-ma,"Brookline, MA",0,0.0,1,2600000,0.00
+macclesfield,Macclesfield,0,0.0,1,2525212,0.00
+fintech,FinTech,0,0.0,1,2441816,0.00
+wien,Wien,0,0.0,1,2368390,0.00
+hameenlinna,Hämeenlinna,0,0.0,1,2347648,0.00
+palermo,Palermo,0,0.0,1,2341280,0.00
+leibi,Leibi,0,0.0,1,2312558,0.00
+hafnarfjorur,Hafnarfjörður,0,0.0,1,2312040,0.00
+swansea,Swansea,0,0.0,1,2209697,0.00
+wilmslow,Wilmslow,0,0.0,1,2194865,0.00
+yverdon-les-baines,Yverdon-les-Baines,0,0.0,1,2154239,0.00
+asker,Asker,0,0.0,1,2080836,0.00
+gateshead,Gateshead,0,0.0,1,2024777,0.00
+tokyo,Tokyo,0,0.0,1,2010000,0.00
+maastricht,Maastricht,0,0.0,1,1970826,0.00
+deventer-the-netheralnds,"Deventer, The Netheralnds",0,0.0,1,1843495,0.00
+magdeburg,Magdeburg,0,0.0,1,1680239,0.00
+alicante,Alicante,0,0.0,1,1638896,0.00
+contentlockr-copenhagen,Contentlockr Copenhagen,0,0.0,1,1628400,0.00
+thessaloniki,Thessaloniki,0,0.0,1,1604828,0.00
+sassuolo,Sassuolo,0,0.0,1,1565068,0.00
+skofja-loka,Skofja Loka,0,0.0,1,1500000,0.00
+havant,Havant,0,0.0,1,1436572,0.00
+harrogate,Harrogate,0,0.0,1,1429804,0.00
+galicia,Galicia,0,0.0,1,1400784,0.00
+molndal,Mölndal,0,0.0,1,1344191,0.00
+alexandroupoli,Alexandroupoli,0,0.0,1,1300000,0.00
+liepzig,Liepzig,0,0.0,1,1266980,0.00
+szeged,Szeged,0,0.0,1,1200000,0.00
+contentlockr-utrecht,Contentlockr Utrecht,0,0.0,1,1156020,0.00
+holten,Holten,0,0.0,1,1151619,0.00
+lugo,Lugo,0,0.0,1,1141748,0.00
+nantes,Nantes,0,0.0,1,1135500,0.00
+lomazzo,Lomazzo,0,0.0,1,1127805,0.00
+freiburg-germay,"Freiburg, Germay",0,0.0,1,1090435,0.00
+kyiv,Kyiv,0,0.0,1,1000000,0.00
+limassol,Limassol,0,0.0,1,1000000,0.00
+aberdeen,Aberdeen,0,0.0,1,812547,0.00
+derby,Derby,0,0.0,1,768521,0.00
+kaunas,Kaunas,0,0.0,1,756043,0.00
+uk-and-usa,UK-and USA,0,0.0,1,746899,0.00
+meda,Meda,0,0.0,1,672095,0.00
+vicenza,Vicenza,0,0.0,1,550134,0.00
+gdansk,Gdańsk,0,0.0,1,504358,0.00
+castellon,Castellón,0,0.0,1,459265,0.00
+haarlem,Haarlem,0,0.0,1,410628,0.00
+noordwijk,Noordwijk,0,0.0,1,372055,0.00
+seoul,Seoul,0,0.0,1,150000,0.00
+stockolm,Stockolm,0,0.0,1,102047,0.00
