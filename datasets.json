@@ -17,6 +17,23 @@
   "metadata": "https://trbf.github.io/trbf-data/europe-defence-rounds-2024-26/dataset.json"
  },
  {
+  "slug": "europe-spinout-outcomes-2024-26",
+  "title": "European research spinouts and who bought them, 2024–26",
+  "headline": "Europe's spinout buyers are drug makers. Its tech spinouts leave Europe.",
+  "summary": "1,006 companies that came out of European universities and public research institutes and had an event between January 2024 and December 2026: 169 sold, 5 listed, 832 raised a round and stayed independent. 20 research spinouts were sold for $100M or more at a disclosed or reported price.",
+  "topic": "Spinouts and exits",
+  "geography": "Europe",
+  "period": "2024–2026",
+  "rows": 1006,
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/europe-spinout-outcomes-2024-26/",
+  "csv": "https://trbf.github.io/trbf-data/europe-spinout-outcomes-2024-26/data.csv",
+  "json": "https://trbf.github.io/trbf-data/europe-spinout-outcomes-2024-26/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/europe-spinout-outcomes-2024-26/dataset.json"
+ },
+ {
   "slug": "europe-ai-deeptech-champions-2024-26",
   "title": "Europe's AI and deep-tech funding rounds 2024–26, and each country's top raiser",
   "headline": "30 countries, 30 champions. Mistral outraised 26 of them combined.",

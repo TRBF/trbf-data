@@ -1,0 +1,422 @@
+{
+ "slug": "europe-spinout-outcomes-2024-26",
+ "title": "European research spinouts and who bought them, 2024–26",
+ "headline": "Europe's spinout buyers are drug makers. <em>Its tech spinouts leave Europe.</em>",
+ "summary": "1,006 companies that came out of European universities and public research institutes and had an event between January 2024 and December 2026: 169 sold, 5 listed, 832 raised a round and stayed independent. 20 research spinouts were sold for $100M or more at a disclosed or reported price.",
+ "card": "Research spinouts with their 2024–26 outcome: buyer, buyer country, price, or the rounds raised.",
+ "topic": "Spinouts and exits",
+ "geography": "Europe",
+ "period": "2024–2026",
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "version": "1.0",
+ "stats": [
+  {
+   "value": "5 of 6",
+   "label": "tech spinouts sold for $100M+ went to a non-European buyer"
+  },
+  {
+   "value": "6 of 7",
+   "label": "European purchases at $100M+ were by drug or diagnostics groups"
+  },
+  {
+   "value": "13 of 20",
+   "label": "spinouts sold for $100M+ left Europe"
+  }
+ ],
+ "image": {
+  "file": "image.png",
+  "alt": "Flow chart: 20 European research spinouts sold for $100M or more in 2024–26, one stream each scaled by price; 13 go to non-European buyers, 7 to European buyers. Six of the 7 European purchases are by drug or diagnostics groups; 5 of the 6 tech spinouts leave Europe."
+ },
+ "summary_table": {
+  "file": "summary.csv",
+  "title": "Spinouts sold, by deal size",
+  "columns": [
+   {
+    "key": "deal_size",
+    "label": "Deal size"
+   },
+   {
+    "key": "spinouts_sold",
+    "label": "Sold",
+    "fmt": "int"
+   },
+   {
+    "key": "us_buyer",
+    "label": "US buyer",
+    "fmt": "int"
+   },
+   {
+    "key": "european_buyer",
+    "label": "European buyer",
+    "fmt": "int"
+   },
+   {
+    "key": "other_buyer",
+    "label": "Other buyer",
+    "fmt": "int"
+   },
+   {
+    "key": "share_us_buyer",
+    "label": "US share",
+    "fmt": "pct"
+   },
+   {
+    "key": "share_left_europe",
+    "label": "Left Europe",
+    "fmt": "pct"
+   }
+  ],
+  "note": "Research spinouts with a buyer placed by headquarters country. Deals with no disclosed price sit in the first row, so that row mixes small and unknown sizes."
+ },
+ "table": {
+  "placeholder": "Search company, university, buyer…",
+  "search": [
+   "company",
+   "institution",
+   "acquirer",
+   "hq_city"
+  ],
+  "filter": {
+   "key": "institution_country",
+   "all": "All countries",
+   "names": "country"
+  },
+  "sort": {
+   "key": "value_headline_usd",
+   "dir": "desc"
+  },
+  "page": 100,
+  "columns": [
+   {
+    "key": "company",
+    "label": "Company · from",
+    "type": "text",
+    "link": "source_urls",
+    "sub": "institution_short"
+   },
+   {
+    "key": "institution_country",
+    "label": "CC",
+    "type": "code"
+   },
+   {
+    "key": "outcome",
+    "label": "Outcome",
+    "type": "text"
+   },
+   {
+    "key": "acquirer",
+    "label": "Buyer",
+    "type": "text"
+   },
+   {
+    "key": "acquirer_country",
+    "label": "Buyer CC",
+    "type": "code"
+   },
+   {
+    "key": "announced_date",
+    "label": "Announced",
+    "type": "date"
+   },
+   {
+    "key": "value_headline_usd",
+    "label": "Deal value",
+    "type": "usd"
+   },
+   {
+    "key": "raised_usd",
+    "label": "Raised 2024–26",
+    "type": "usd"
+   },
+   {
+    "key": "research_spinout",
+    "label": "Spinout",
+    "type": "flag"
+   }
+  ]
+ },
+ "method": [
+  "The starting point is 12,243 companies taken from 111 named sources (spin-off lists of universities and research institutes, transfer-office portfolios, national reports), plus a table of 7,169 European equity rounds for 2024–26.",
+  "**Sold or listed:** exits from an earlier check of those lists, plus research passes on 13 December 2026 through press releases, university news and trade press that re-checked every deal of $100M or more. Each of those rows records the page that states the deal and the page that states the research origin.",
+  "**Independent:** a spinout from the lists that raised at least one equity round in 2024–26 (matched by name and country) and has no sale on record, plus companies whose funding announcement names the institution they came from.",
+  "**The chart** uses the rows with `in_headline` = 1. Rules, in order: sold (acquisition, majority stake, merger, take-private) with the deal announced in 2024–26; a research spinout by the institution's list, the company's statement or established press; a price disclosed by the parties or a figure reported by a named outlet, $100M or more including milestones; not a stock-market listed company 20 or more years old at the sale. Every large deal that fails a rule keeps its row, with the reason in `chart_exclusion`.",
+  "Buyers are placed by headquarters country; where a group pays through an affiliate (Roche through Foundation Medicine), the group counts. Sector: biotech and medtech count as life science (drugs, diagnostics and medical devices), everything else as tech."
+ ],
+ "caveats": [
+  "The 20 are a floor. Not every candidate could be checked; the unchecked ones on record have American buyers, except Silex Microsystems, a KTH spinout whose Chinese owner reportedly sold a stake to Swedish investors in 2025, for which no source could be opened. Eight of the 20 are announced deals whose closing was not sourced.",
+  "Three chart values are press figures, not disclosed prices (`value_kind` = reported): Textkernel, Exscientia and mimic robotics. mimic is drawn at EUR 300M on a Handelsblatt report of 'hundreds of millions, possibly exceeding 300 million euros'. It is the only tech spinout with a European buyer; without press figures there is none.",
+  "Most life-science spinouts left Europe too: 8 of 14, Tubulis the largest. The chart's claim is about who the European buyers are, not about where drug spinouts go.",
+  "Deals with no reported price are not drawn. 58 spinouts in the table went to European buyers at a small or unknown price, among them Prior Labs (SAP), Septentrio (Hexagon), Fernride (Quantum Systems), Sevensense (ABB) and Emmi AI (Mistral). Pharma discloses prices more often than tech does, which favours the pattern.",
+  "Values are of different kinds (`value_kind`): upfront plus milestones that may never be paid, a valuation for a majority stake (Nexthink), an equity value, a distressed sale (Mynaric).",
+  "Left out on contested origin: Verona Pharma (Merck, about $10bn), Darktrace (Thoma Bravo, $5.3bn), Merus (Genmab, $8bn). Left out on age: MorphoSys, u-blox, Mithra, CureVac. Outside the window: Olink, Orchard. With the four old listed companies the chart would have 24 deals, 14 leaving Europe.",
+  "144 independent rows rest on a script reading a funding article (`spinout_basis` = funding_article); roughly one in five of those has an imperfect field. Swiss spinouts are over-represented among small sales."
+ ],
+ "columns": [
+  {
+   "name": "id",
+   "type": "id",
+   "description": "Row identifier, stable across versions."
+  },
+  {
+   "name": "company",
+   "type": "string",
+   "description": "Company name.",
+   "required": true
+  },
+  {
+   "name": "institution",
+   "type": "string",
+   "description": "University or public research institute the company came out of, as stated by the source. Several joined by `; `."
+  },
+  {
+   "name": "institution_short",
+   "type": "string",
+   "description": "First-named institution, normalised."
+  },
+  {
+   "name": "institution_country",
+   "type": "country",
+   "description": "Country of that institution."
+  },
+  {
+   "name": "founded_year",
+   "type": "int",
+   "description": "Founding year where a source gives it."
+  },
+  {
+   "name": "spinout_basis",
+   "type": "enum",
+   "description": "Why the row counts as a research spinout: `tto_list` or `institution_list` (the institution's own spin-off list or news), `company_statement`, `press`, `funding_article` (stated in a funding announcement, extracted by script), `student_founded`, `disputed`, `unchecked` (origin not page-checked), `not_spinout` (checked, no research origin found).",
+   "required": true,
+   "values": [
+    "tto_list",
+    "institution_list",
+    "company_statement",
+    "press",
+    "funding_article",
+    "student_founded",
+    "disputed",
+    "unchecked",
+    "not_spinout"
+   ]
+  },
+  {
+   "name": "research_spinout",
+   "type": "flag",
+   "description": "1 if counted as a research spinout. 0 for rows that were checked and left out (not_spinout, student_founded, disputed).",
+   "required": true
+  },
+  {
+   "name": "sector",
+   "type": "string",
+   "description": "biotech, medtech, software_ai, semis_hardware, quantum, energy_climate, space or other. Filled for researched deals only. biotech and medtech are life science; the rest is tech."
+  },
+  {
+   "name": "outcome",
+   "type": "enum",
+   "description": "`sold` (acquisition, majority stake, merger, take-private or asset sale announced 2024–26), `listed` (IPO or SPAC listing), `independent` (raised an equity round 2024–26, no sale found).",
+   "required": true,
+   "values": [
+    "sold",
+    "listed",
+    "independent"
+   ]
+  },
+  {
+   "name": "deal_type",
+   "type": "string",
+   "description": "acquisition, majority_stake, merger, take_private, asset_sale or ipo."
+  },
+  {
+   "name": "deal_status",
+   "type": "string",
+   "description": "completed, announced or terminated, as of the source. Empty when not checked."
+  },
+  {
+   "name": "announced_date",
+   "type": "date",
+   "description": "Deal announcement date; year only for rows carried over from the earlier exits table. Two rows announced in 2023 are kept for reference and flagged in `chart_exclusion`."
+  },
+  {
+   "name": "acquirer",
+   "type": "string",
+   "description": "Direct buyer."
+  },
+  {
+   "name": "acquirer_country",
+   "type": "country",
+   "description": "Headquarters country of the direct buyer; private-equity firms by firm headquarters."
+  },
+  {
+   "name": "buyer_region",
+   "type": "string",
+   "description": "US, Europe (EU, UK, EFTA) or Other, from `acquirer_country`."
+  },
+  {
+   "name": "acquirer_parent",
+   "type": "string",
+   "description": "Parent of the buyer where it differs."
+  },
+  {
+   "name": "acquirer_parent_country",
+   "type": "country",
+   "description": "Headquarters country of the parent."
+  },
+  {
+   "name": "value_headline_usd",
+   "type": "usd",
+   "description": "Headline deal value including milestones, in US dollars at announcement. Empty when undisclosed."
+  },
+  {
+   "name": "value_upfront_usd",
+   "type": "usd",
+   "description": "Upfront part where stated."
+  },
+  {
+   "name": "value_kind",
+   "type": "string",
+   "description": "What the headline value is: upfront_plus_milestones, price, equity_value, valuation (majority stake at a stated valuation), reported (a press figure, not disclosed by the parties) or distressed."
+  },
+  {
+   "name": "value_note",
+   "type": "string",
+   "description": "Original wording and currency; says `reported` when the figure comes from the press, not the parties."
+  },
+  {
+   "name": "distressed",
+   "type": "flag",
+   "description": "1 if sold out of insolvency, restructuring or wind-down. Filled for sold rows."
+  },
+  {
+   "name": "listed_at_sale",
+   "type": "flag",
+   "description": "1 if the company was stock-market listed when sold. Filled for large deals only; empty means not recorded."
+  },
+  {
+   "name": "in_headline",
+   "type": "flag",
+   "description": "1 for the deals on the chart; the rules are in the method.",
+   "required": true
+  },
+  {
+   "name": "chart_exclusion",
+   "type": "string",
+   "description": "For a sale of $100M or more that is not on the chart: the rule that excluded it."
+  },
+  {
+   "name": "hq_country",
+   "type": "country",
+   "description": "Company headquarters country in the funding data."
+  },
+  {
+   "name": "hq_city",
+   "type": "string",
+   "description": "Company headquarters city in the funding data."
+  },
+  {
+   "name": "n_rounds",
+   "type": "int",
+   "description": "Equity rounds found for 2024–26."
+  },
+  {
+   "name": "raised_usd",
+   "type": "usd",
+   "description": "Sum of those rounds."
+  },
+  {
+   "name": "largest_round_usd",
+   "type": "usd",
+   "description": "Largest of those rounds."
+  },
+  {
+   "name": "last_round_date",
+   "type": "date",
+   "description": "Date of the latest round found."
+  },
+  {
+   "name": "lead_investors",
+   "type": "list",
+   "description": "Lead investors of the largest round."
+  },
+  {
+   "name": "has_us_investor",
+   "type": "flag",
+   "description": "1 if any placed investor in the 2024–26 rounds is US-headquartered; empty when no investor could be placed."
+  },
+  {
+   "name": "lead_us",
+   "type": "flag",
+   "description": "1 if a lead investor is US-headquartered; empty when the lead is not placed."
+  },
+  {
+   "name": "confidence",
+   "type": "string",
+   "description": "`verified` (deal page opened and quote seen), `snippet` (seen in a search-result excerpt, page not opened), `list` (institution list match), `extracted` (script-extracted from a funding article)."
+  },
+  {
+   "name": "notes",
+   "type": "string",
+   "description": "Remarks on origin, status and buyer."
+  },
+  {
+   "name": "source_urls",
+   "type": "urls",
+   "description": "Sources for the row.",
+   "required": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "Spin-off lists and portfolios of universities, institutes and transfer offices (111 named sources)",
+   "url": "https://entrepreneurship.ethz.ch/startup-stories/explore-startup-portraits-and-success-stories/uebersicht-eth-spin-offs.html",
+   "used_for": "Which companies are research spinouts; ETH Zurich shown as the example, each row links its own list",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Max Planck Innovation spin-off list",
+   "url": "https://www.max-planck-innovation.com/spin-off/innovative-spin-offs.html",
+   "used_for": "Origin of MorphoSys and Cardior",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Royal Academy of Engineering, Spotlight on Spinouts 2026",
+   "url": "https://raeng.org.uk/media/yfpdjrqu/01_spotlight_report_final_2026.pdf",
+   "used_for": "UK spinout exits and origins",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Swiss Venture Capital Report 2025 and 2026",
+   "url": "https://www.seca.ch/media/dfom01dp/vcreport_2026_web.pdf",
+   "used_for": "Swiss exits and rounds",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "Company, buyer and university press releases",
+   "url": "https://www.gilead.com/news",
+   "used_for": "Deal terms; each row links the release used",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "startupticker.ch, Tech.eu, Fierce Biotech, pharmaphorum and other trade press",
+   "url": "https://www.startupticker.ch/",
+   "used_for": "Deal announcements and reported values",
+   "terms": "Facts and links only"
+  },
+  {
+   "name": "European funding rounds 2024–26 (own dataset)",
+   "url": "https://trbf.github.io/trbf-data/europe-funding-2024-26/",
+   "used_for": "Rounds raised by spinouts that stayed independent",
+   "terms": "See that page"
+  }
+ ],
+ "licence": "Free to use with a link to this page. Each row states facts from the linked pages.",
+ "changelog": [
+  {
+   "date": "2026-12-14",
+   "version": "1.0",
+   "note": "First release with the post."
+  }
+ ]
+}
