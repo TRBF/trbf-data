@@ -1,5 +1,22 @@
 [
  {
+  "slug": "europe-ai-deeptech-champions-2024-26",
+  "title": "Europe's AI and deep-tech funding rounds 2024–26, and each country's top raiser",
+  "headline": "30 countries, 30 champions. Mistral outraised 26 of them combined.",
+  "summary": "2,997 equity rounds raised by 2,539 European AI and deep-tech companies from January 2024 to 12 December 2026, with the company that raised the most in each of 30 countries flagged. The 211 rounds of the leading companies were checked against announcements and press.",
+  "topic": "Startup funding",
+  "geography": "Europe",
+  "period": "2024–2026",
+  "rows": 2997,
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/europe-ai-deeptech-champions-2024-26/",
+  "csv": "https://trbf.github.io/trbf-data/europe-ai-deeptech-champions-2024-26/data.csv",
+  "json": "https://trbf.github.io/trbf-data/europe-ai-deeptech-champions-2024-26/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/europe-ai-deeptech-champions-2024-26/dataset.json"
+ },
+ {
   "slug": "europe-ai-research-vs-money-2024-26",
   "title": "Europe's AI research vs AI venture money, by city, 2024–26",
   "headline": "20% of Europe's top AI research. 4% of the AI money.",

@@ -1,0 +1,31 @@
+country,country_name,champion,city,raised_usd,upper_bound,rounds,web_verified,runner_up,runner_up_usd
+FR,France,Mistral AI,Paris,5981700000,0,3,1,Advanced Machine Intelligence (AMI Labs),1030000000
+GB,United Kingdom,Nscale,London,3255000000,0,3,1,Wayve,2310000000
+DE,Germany,Helsing,Munich,2981000000,0,3,1,Quantum Systems,1588400000
+SE,Sweden,Lovable,Stockholm,952500000,0,5,1,Tandem Health,159500000
+FI,Finland,ICEYE,Espoo,853600000,0,4,1,IQM Quantum Computers,377600000
+NL,Netherlands,Wonderful,Amsterdam,834000000,0,4,1,Nearfield Instruments,526400000
+PT,Portugal,TEKEVER,Lisbon,654000000,1,2,1,Feedzai,75000000
+BG,Bulgaria,EnduroSat,Sofia,309000000,0,2,1,Team-GPT,4500000
+ES,Spain,Multiverse Computing,San Sebastian,242200000,0,2,1,PLD Space,209000000
+CH,Switzerland,Kandou AI,Saint-Sulpice,225000000,0,1,1,Gravis Robotics,223000000
+IT,Italy,D-Orbit,Fino Mornasco,218530000,0,3,1,Generative Bionics,81960900
+PL,Poland,Viktor,Warsaw,175000000,0,2,1,Nomagic,54000000
+IE,Ireland,XOCEAN,Co. Louth,118000000,1,1,1,Manna Air Delivery,80000000
+CY,Cyprus,Omilia,Larnaca,67000000,0,1,1,Aiphoria,34000000
+AT,Austria,Prewave,Vienna,67000000,0,1,1,enspired,44500000
+BE,Belgium,Ectro (formerly Aerospacelab),Charleroi,66000000,0,1,1,Conveo,55300000
+LV,Latvia,Aerones,Riga,62000000,0,1,1,Origin Robotics,4400000
+LU,Luxembourg,Gcore,Luxembourg,60000000,0,1,1,R3 Robotics (formerly Circu Li-ion),16500000
+DK,Denmark,GetWhy,Copenhagen,54400000,0,2,1,Cerebriu,35524440
+SI,Slovenia,Sunrise Robotics,Ljubljana,48500000,1,2,1,,0
+CZ,Czechia,Duvo,Prague,47000000,0,2,1,Resistant AI,25000000
+NO,Norway,Maritime Robotics,Trondheim,44500000,0,2,1,Lace Lithography,39900000
+LT,Lithuania,nexos.ai,Vilnius,42900000,0,2,1,Sintra,17200000
+EE,Estonia,Frankenburg Technologies,Tallinn,39900000,0,2,1,SkySelect,9000000
+RO,Romania,DRUID AI,Bucharest,31000000,0,1,1,.lumen,5200000
+IS,Iceland,Treble Technologies,Reykjavik,30200000,0,2,1,Euler,2300000
+HU,Hungary,Turbine,Budapest,25000000,0,1,1,Kodesage,9000000
+HR,Croatia,Orqa,Osijek,20800000,0,2,1,,0
+GR,Greece,Delian Alliance Industries,Athens,14000000,0,1,1,Progressive Robotics,1600000
+SK,Slovakia,Powerful Medical,Bratislava,5400000,0,1,1,TrollWall AI (elv.ai),1440000
