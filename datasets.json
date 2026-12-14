@@ -1,5 +1,22 @@
 [
  {
+  "slug": "europe-domestic-investors-2024-26",
+  "title": "Who funds each European country's big rounds: home or foreign investors, 2024–26",
+  "headline": "Swiss money starts Swiss startups. Someone else scales them.",
+  "summary": "7,169 European funding rounds announced from January 2024 to December 2026, each flagged for whether an investor from the startup's own country is in it. 5,018 have at least one investor placed by headquarters country. The 27 Swiss rows of $100M and up were checked by hand: 21 stand as rounds of $100M and up, and a Swiss investor is named in 4.",
+  "topic": "Startup funding",
+  "geography": "Europe",
+  "period": "2024–2026",
+  "rows": 7169,
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/",
+  "csv": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/data.csv",
+  "json": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/dataset.json"
+ },
+ {
   "slug": "europe-defence-rounds-2024-26",
   "title": "European defence and dual-use funding rounds 2024–26, by lead investor origin",
   "headline": "13 big defence rounds in Europe this year. Europeans led 2.",

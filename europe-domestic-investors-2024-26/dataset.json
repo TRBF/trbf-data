@@ -1,0 +1,342 @@
+{
+  "slug": "europe-domestic-investors-2024-26",
+  "title": "Who funds each European country's big rounds: home or foreign investors, 2024–26",
+  "headline": "Swiss money starts Swiss startups. <em>Someone else scales them.</em>",
+  "summary": "7,169 European funding rounds announced from January 2024 to December 2026, each flagged for whether an investor from the startup's own country is in it. 5,018 have at least one investor placed by headquarters country. The 27 Swiss rows of $100M and up were checked by hand: 21 stand as rounds of $100M and up, and a Swiss investor is named in 4.",
+  "card": "Share of each country's rounds with a home investor, by round size.",
+  "topic": "Startup funding",
+  "geography": "Europe",
+  "period": "2024–2026",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "version": "1.0",
+  "stats": [
+    {
+      "value": "4 of 21",
+      "label": "Swiss rounds of $100M+ name a Swiss investor, checked by hand (automatic count 2 of 18, 11%)"
+    },
+    {
+      "value": "53%",
+      "label": "of rounds of $100M+ in the rest of Europe have a home investor (153 of 287, automatic count)"
+    },
+    {
+      "value": "72%",
+      "label": "of Swiss rounds under $5M have a Swiss investor (58 of 80); rest of Europe 74%"
+    }
+  ],
+  "image": {
+    "file": "image.png",
+    "alt": "Two extruded slabs showing the share of rounds with a home-country investor by round size. Switzerland falls from 72% under $5M to 4 of 21 at $100M and up, checked by hand; the rest of Europe falls from 74% to 53% on the automatic count."
+  },
+  "summary_table": {
+    "file": "summary.csv",
+    "title": "Rounds of $100M and up, by country",
+    "columns": [
+      {
+        "key": "country",
+        "label": "Country"
+      },
+      {
+        "key": "rounds_100m_plus",
+        "label": "Rounds of $100M+",
+        "fmt": "int"
+      },
+      {
+        "key": "rounds_100m_plus_placed",
+        "label": "With a placed investor",
+        "fmt": "int"
+      },
+      {
+        "key": "with_domestic_investor",
+        "label": "With a home investor",
+        "fmt": "int"
+      },
+      {
+        "key": "share_domestic_100m_plus",
+        "label": "Home investor, $100M+",
+        "fmt": "pct"
+      },
+      {
+        "key": "share_any_european_100m_plus",
+        "label": "Any European investor, $100M+",
+        "fmt": "pct"
+      },
+      {
+        "key": "rounds_all_sizes_placed",
+        "label": "Rounds, all sizes, placed",
+        "fmt": "int"
+      },
+      {
+        "key": "share_domestic_all_sizes",
+        "label": "Home investor, all sizes",
+        "fmt": "pct"
+      }
+    ],
+    "note": "Automatic count, same rule for every country. Shares use rounds with at least one placed investor. Countries with fewer than 10 placed rounds of $100M+ swing on one round."
+  },
+  "table": {
+    "placeholder": "Search company, investor, city…",
+    "search": [
+      "company",
+      "city",
+      "investors",
+      "stage"
+    ],
+    "filter": {
+      "key": "country",
+      "all": "All countries",
+      "names": "country"
+    },
+    "sort": {
+      "key": "amount_usd",
+      "dir": "desc"
+    },
+    "page": 100,
+    "columns": [
+      {
+        "key": "company",
+        "label": "Company · investors",
+        "type": "text",
+        "link": "source_urls",
+        "sub": "investors"
+      },
+      {
+        "key": "country",
+        "label": "CC",
+        "type": "code"
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "date"
+      },
+      {
+        "key": "amount_usd",
+        "label": "Amount",
+        "type": "usd"
+      },
+      {
+        "key": "investor_countries",
+        "label": "Investor countries",
+        "type": "text"
+      },
+      {
+        "key": "has_domestic_investor",
+        "label": "Home investor",
+        "type": "flag"
+      },
+      {
+        "key": "hand_has_domestic_investor",
+        "label": "Home investor, hand check",
+        "type": "flag"
+      }
+    ]
+  },
+  "method": [
+    "Rounds come from the dataset European funding rounds 2024–26, by investor origin (7,169 funding rounds from FinSMEs, EU-Startups, Tech.eu, Silicon Canals, ArcticStartup, UKTN and two open datasets). Each row links its sources.",
+    "Investors are placed by headquarters country. A round has a home investor when at least one placed investor is headquartered in the startup's country. A US fund investing from a Zurich office counts as US.",
+    "Shares use the 5,018 rounds with at least one placed investor, split into four size bands: under $5M, $5–20M, $20–100M, $100M and up.",
+    "All 27 Swiss rows of $100M and up were checked by hand against the company release or a news report. Six were set aside: an asset-backed fleet loan (Carvolution), a contribution in kind to a listed hotel company (Ultima Capital), an undisclosed infrastructure investment (Youdera), a cumulative funding total (ANYbotics), a $30M Series A reported with collaboration payments (SixPeaks Bio) and an amount not confirmed from a source (Distalmotion, February 2025). Of the 21 left, 4 name a Swiss investor: Alentis Therapeutics (BB Pureos), Climeworks (BigPoint Holding, Partners Group), Granite Bio (Novartis Venture Fund) and Acutronic Group (Pictet Alternative Advisors). Two of the 21 (both CeQur) name no investor, so the count is 4 of 19 among rounds that name one. The hand check is in the hand_* columns; the automatic flags are unchanged so every country is counted on the same rule.",
+    "Sector check: rounds were tagged as health by whole words in the company name (therapeutics, bio, pharma, medical, health and similar) or a life-science specialist among the investors. On the automatic count, of $100M+ placed rounds outside Switzerland, health rounds have a home investor in 23 of 37 and other rounds in 130 of 250. In Switzerland: 2 of 11 health rounds and 0 of 7 others. The tag is approximate.",
+    "Syndicate-size check: placed investors per $100M+ round average 4.5 in Switzerland and 4.5 in the rest of Europe, so the Swiss gap is not a matter of fewer investors per round.",
+    "Investor lists were cleaned for this release: text cut off mid-phrase was removed or trimmed in 344 rows. Nine rows listed the company as its own investor; that entry was taken out of the placement, and three rows lost their home-investor flag as a result (Vertical Aerospace, Eneida, CeLLife Technologies). This moves the rest of Europe at $100M and up from 154 to 153 of 287. Where a cut-off name of a real investor was removed, the placement count can exceed the names listed."
+  ],
+  "caveats": [
+    "About half of investor mentions are placed. Unplaced investors are left out, so the home-investor shares are floors. The hand check shows how much this matters for Switzerland: 2 of 18 automatic, 4 of 21 by hand. Other countries were not hand-checked and would also rise.",
+    "The Swiss Venture Capital Report lists show Swiss participation in 5 of 12 rounds of CHF 100m and up for 2022-25, a different period, threshold and investor list. This press-based count is likely to understate Swiss participation.",
+    "The automatic Swiss count includes four rows the hand check set aside; without them it is 2 of 14.",
+    "The rest of Europe was not cleaned by hand and still contains some loan and bank-credit rows.",
+    "The rest of Europe still contains at least four rounds listed twice under two names (Flo, MMI, Oxford Quantum Circuits, Isomorphic Labs). Without them the share at $100M and up is 152 of 283, 54%.",
+    "The count comes from press reports and is not an official total of Swiss rounds. With 21 rounds, one round moves the share by about 5 points.",
+    "Acutronic Group is growth equity in an established manufacturer, reported by two secondary sources; no company release was found. Without it the hand count is 3 of 20.",
+    "Small countries have fewer home funds, so a lower home share in big rounds is partly mechanical. On the automatic count Sweden has a home investor in 10 of 16 rounds of $100M and up, the Netherlands 9 of 19 and Spain 8 of 15.",
+    "Existing investors are often said to take part without being named. Distalmotion, Kandou AI and CeQur are examples. A Swiss investor among them would not be counted.",
+    "A home investor in the round is not the same as a home lead or home ownership.",
+    "Germany and France are under-covered because their main funding trackers do not allow automated access."
+  ],
+  "columns": [
+    {
+      "name": "id",
+      "type": "id",
+      "description": "Round identifier, same as in the source dataset."
+    },
+    {
+      "name": "company",
+      "type": "string",
+      "required": true,
+      "description": "Company that raised the round."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Headquarters city as reported."
+    },
+    {
+      "name": "country",
+      "type": "country",
+      "required": true,
+      "description": "Headquarters country of the company."
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "required": true,
+      "description": "Announcement date."
+    },
+    {
+      "name": "stage",
+      "type": "string",
+      "description": "Stage as reported, lower case."
+    },
+    {
+      "name": "amount_usd",
+      "type": "usd",
+      "required": true,
+      "description": "Round size in US dollars, converted at the rate of the announcement month."
+    },
+    {
+      "name": "size_band",
+      "type": "string",
+      "required": true,
+      "description": "under_5m, 5m_20m, 20m_100m or 100m_plus."
+    },
+    {
+      "name": "investors",
+      "type": "list",
+      "description": "Investors named in the sources, after removing cut-off text."
+    },
+    {
+      "name": "investor_countries",
+      "type": "countries",
+      "description": "Headquarters countries of the placed investors. EU marks an EU institution."
+    },
+    {
+      "name": "n_investors_placed",
+      "type": "int",
+      "required": true,
+      "description": "Number of investors placed by country. Rounds with 0 are outside the shares."
+    },
+    {
+      "name": "has_domestic_investor",
+      "type": "flag",
+      "description": "1 if a placed investor is headquartered in the company's country. Empty when no investor is placed."
+    },
+    {
+      "name": "has_other_european_investor",
+      "type": "flag",
+      "description": "1 if a placed investor is headquartered in another EU, UK or EFTA country, or is an EU institution."
+    },
+    {
+      "name": "has_us_investor",
+      "type": "flag",
+      "description": "1 if a placed investor is headquartered in the US."
+    },
+    {
+      "name": "has_non_european_investor",
+      "type": "flag",
+      "description": "1 if a placed investor is headquartered outside the EU, UK and EFTA."
+    },
+    {
+      "name": "hand_checked",
+      "type": "flag",
+      "required": true,
+      "description": "1 for the 27 Swiss rows of $100M and up checked by hand."
+    },
+    {
+      "name": "hand_status",
+      "type": "string",
+      "description": "counted or excluded, for hand-checked rows."
+    },
+    {
+      "name": "hand_has_domestic_investor",
+      "type": "flag",
+      "description": "Hand check: 1 if a Swiss investor is named in the round. Empty when no investor is named or the row is excluded."
+    },
+    {
+      "name": "hand_note",
+      "type": "string",
+      "description": "What the source says about the investors or why the row was set aside."
+    },
+    {
+      "name": "source_names",
+      "type": "list",
+      "description": "Sources of the round."
+    },
+    {
+      "name": "source_urls",
+      "type": "urls",
+      "required": true,
+      "description": "Source URLs; hand-checked rows add the page used for the check."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FinSMEs",
+      "url": "https://www.finsmes.com/",
+      "used_for": "Funding announcements",
+      "terms": "Facts and links only"
+    },
+    {
+      "name": "EU-Startups",
+      "url": "https://www.eu-startups.com/",
+      "used_for": "Funding announcements",
+      "terms": "Facts and links only"
+    },
+    {
+      "name": "Tech.eu",
+      "url": "https://tech.eu/",
+      "used_for": "Funding announcements and weekly recaps",
+      "terms": "Facts and links only"
+    },
+    {
+      "name": "Silicon Canals",
+      "url": "https://siliconcanals.com/",
+      "used_for": "Funding announcements",
+      "terms": "Facts and links only"
+    },
+    {
+      "name": "ArcticStartup",
+      "url": "https://arcticstartup.com/",
+      "used_for": "Nordic and Baltic announcements",
+      "terms": "Facts and links only"
+    },
+    {
+      "name": "UKTN",
+      "url": "https://www.uktech.news/",
+      "used_for": "UK announcements",
+      "terms": "Facts and links only"
+    },
+    {
+      "name": "Just Raised (Hugging Face: LoLwtf/startup_funding_rounds)",
+      "url": "https://huggingface.co/datasets/LoLwtf/startup_funding_rounds",
+      "used_for": "Additional rounds, snapshot 2026-11-20",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "name": "Fliar Radar (Hugging Face: fliarbi/global-startup-funding)",
+      "url": "https://huggingface.co/datasets/fliarbi/global-startup-funding",
+      "used_for": "Additional rounds, 25% sample released 2026-10-17",
+      "terms": "CC BY-NC 4.0"
+    },
+    {
+      "name": "Wikidata, investor websites",
+      "url": "https://www.wikidata.org/",
+      "used_for": "Investor headquarters",
+      "terms": "CC0 / public pages"
+    },
+    {
+      "name": "Company releases and law-firm deal notes",
+      "url": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/",
+      "used_for": "Hand check of Swiss rounds of $100M and up, one URL per row",
+      "terms": "Facts and links only"
+    }
+  ],
+  "licence": "Free to use with a link to this page. Rows taken from the Fliar Radar dataset carry its non-commercial licence (see `source_names`); each row otherwise states facts from the linked articles.",
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "version": "1.0",
+      "note": "First release with the post."
+    }
+  ]
+}
