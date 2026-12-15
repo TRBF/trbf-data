@@ -34,6 +34,23 @@
   "metadata": "https://trbf.github.io/trbf-data/github-ai-coauthored-commits-2025-26/dataset.json"
  },
  {
+  "slug": "npm-downloads-2015-26",
+  "title": "npm registry downloads by day, all packages, 2015 to November 2026",
+  "headline": "npm downloads in November 2026 were 3.3 times those of November 2025. The year before: 1.4 times.",
+  "summary": "Daily download totals for the whole npm registry from npm's public downloads API, summed by month and year, with monthly totals for 60 packages fixed in advance. November 2025: 397bn. November 2026: 1,310bn. An average weekend day carried 33% of an average weekday's downloads in November 2025 and 49% in November 2026. A download is one package file served, so the count includes build servers, mirrors and bots and is not a count of people.",
+  "topic": "Software",
+  "geography": "World",
+  "period": "2015–2026",
+  "rows": 5423,
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/npm-downloads-2015-26/",
+  "csv": "https://trbf.github.io/trbf-data/npm-downloads-2015-26/data.csv",
+  "json": "https://trbf.github.io/trbf-data/npm-downloads-2015-26/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/npm-downloads-2015-26/dataset.json"
+ },
+ {
   "slug": "europe-defence-rounds-2024-26",
   "title": "European defence and dual-use funding rounds 2024–26, by lead investor origin",
   "headline": "13 big defence rounds in Europe this year. Europeans led 2.",

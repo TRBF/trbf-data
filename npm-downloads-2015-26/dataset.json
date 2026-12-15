@@ -188,7 +188,7 @@
   },
   {
    "name": "is_weekend",
-   "type": "bool",
+   "type": "flag",
    "description": "1 for Saturday and Sunday, daily rows only."
   },
   {
