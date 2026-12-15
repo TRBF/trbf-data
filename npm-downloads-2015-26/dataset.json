@@ -1,0 +1,256 @@
+{
+ "slug": "npm-downloads-2015-26",
+ "title": "npm registry downloads by day, all packages, 2015 to November 2026",
+ "headline": "npm downloads in November 2026 were 3.3 times those of November 2025. <em>The year before: 1.4 times.</em>",
+ "summary": "Daily download totals for the whole npm registry from npm's public downloads API, summed by month and year, with monthly totals for 60 packages fixed in advance. November 2025: 397bn. November 2026: 1,310bn. An average weekend day carried 33% of an average weekday's downloads in November 2025 and 49% in November 2026. A download is one package file served, so the count includes build servers, mirrors and bots and is not a count of people.",
+ "card": "Daily npm registry downloads since 2015, and 60 packages by month.",
+ "topic": "Software",
+ "geography": "World",
+ "period": "2015–2026",
+ "published": "2026-12-15",
+ "updated": "2026-12-15",
+ "version": "1.0",
+ "stats": [
+  {
+   "value": "3.3×",
+   "label": "downloads in November 2026 against November 2025 (397bn to 1,310bn)"
+  },
+  {
+   "value": "49%",
+   "label": "an average weekend day as a share of an average weekday, November 2026 (33% in November 2025, 25% in November 2022)"
+  },
+  {
+   "value": "51 of 60",
+   "label": "packages on a list fixed in advance at least doubled, November 2025 to November 2026 (median 3.2 times)"
+  }
+ ],
+ "image": {
+  "file": "image.png",
+  "alt": "Twelve bars, one per November from 2015 to 2026. The bars rise steadily to 397bn in 2025; the last bar, 1,310bn in 2026, is 3.3 times as tall."
+ },
+ "summary_table": {
+  "file": "summary.csv",
+  "title": "Each November and each year, all packages",
+  "columns": [
+   {
+    "key": "year",
+    "label": "Year"
+   },
+   {
+    "key": "november_downloads",
+    "label": "November downloads",
+    "fmt": "int"
+   },
+   {
+    "key": "november_multiple_on_previous",
+    "label": "× previous November"
+   },
+   {
+    "key": "november_weekend_day_percent_of_weekday",
+    "label": "Weekend day as % of weekday, November"
+   },
+   {
+    "key": "november_zero_days",
+    "label": "Zero days in November",
+    "fmt": "int"
+   },
+   {
+    "key": "year_downloads",
+    "label": "Year downloads",
+    "fmt": "int"
+   },
+   {
+    "key": "year_multiple_on_previous",
+    "label": "× previous year"
+   },
+   {
+    "key": "year_months_covered",
+    "label": "Months covered",
+    "fmt": "int"
+   },
+   {
+    "key": "year_zero_days",
+    "label": "Zero days in year",
+    "fmt": "int"
+   }
+  ],
+  "note": "The 2026 year total covers January to November. Days for which the API returns zero are counted as zero in the totals and left out of the weekend and weekday averages. The series starts on 27 February 2015; the API returns zero for 10 January to 26 February 2015."
+ },
+ "table": {
+  "placeholder": "Search date or package…",
+  "search": [
+   "date",
+   "package"
+  ],
+  "filter": {
+   "key": "series",
+   "all": "Both series"
+  },
+  "sort": {
+   "key": "date",
+   "dir": "desc"
+  },
+  "page": 100,
+  "columns": [
+   {
+    "key": "date",
+    "label": "Date",
+    "type": "text",
+    "link": "source_url"
+   },
+   {
+    "key": "series",
+    "label": "Series",
+    "type": "tag"
+   },
+   {
+    "key": "package",
+    "label": "Package",
+    "type": "text"
+   },
+   {
+    "key": "downloads",
+    "label": "Downloads",
+    "type": "int"
+   },
+   {
+    "key": "weekday",
+    "label": "Weekday",
+    "type": "text"
+   },
+   {
+    "key": "zero_days",
+    "label": "Zero days",
+    "type": "int"
+   }
+  ]
+ },
+ "method": [
+  "**Source.** npm's public downloads API, `GET https://api.npmjs.org/downloads/range/{start}:{end}` with no package name, which returns one total per day for all packages. Requests covered half a calendar year each, 1 January 2015 to 30 November 2026. Package rows come from the same endpoint with a package name, 1 June 2025 to 30 November 2026, one request per package, summed by calendar month.",
+  "**What a download is.** npm describes the count as follows: \"npm's download stats are naïve by design: they are simply a count of the number of HTTP 200 responses we served that were tarball files, i.e. packages. This means the number includes: automated build servers, downloads by mirrors, robots that download every package for analysis.\" Days are UTC days.",
+  "**Monthly and yearly totals.** Sums of the daily rows. November multiples compare one November with the one before: 2019 1.78, 2020 1.72, 2021 1.46, 2022 1.36, 2023 1.10, 2024 1.30, 2025 1.37, 2026 3.30. Full-year multiples: 2019 2.03, 2020 1.76, 2021 1.51, 2022 1.37, 2023 1.21, 2024 1.17, 2025 1.36. January to November 2026 against January to November 2025: 2.40.",
+  "**Step or slope.** Downloads per day rose in each of the 11 months of 2026 over the month before, by between 4% and 22%. From 15 January to 30 November 2026 no day was more than 36% above the same weekday one week earlier. No single date carries the rise.",
+  "**Weekend ratio.** For each month: the mean of Saturday and Sunday totals divided by the mean of Monday to Friday totals, zero days left out, public holidays left in. November values: 2019 26%, 2020 28%, 2021 25%, 2022 25%, 2023 26%, 2024 31%, 2025 33%, 2026 49%. US Thanksgiving falls on a Thursday in every November; without that Thursday and the Friday after it the ratio is 33% in 2025 and 48% in 2026. Each month of 2026 is above the same month of 2025.",
+  "**Package list.** Fixed before the package counts were pulled: the first 30 entries of a public list of the most depended-upon npm packages (compiled in August 2019 from the dependency graph), plus 30 named packages covering frameworks, build tools, test tools and AI software kits. Counts for nine of the named packages had been seen in an earlier, smaller pull. 51 of the 60 at least doubled from November 2025 to November 2026; the median multiple is 3.2; one fell. The 60 packages together are 4.3% of all registry downloads in November 2025 and 3.9% in November 2026.",
+  "**Developer counts for comparison.** GitHub's Octoverse reports \"180 million-plus developers\" in October 2025 and \"more than 225 million\" in October 2026, and 134% growth in monthly TypeScript contributors from September 2025 to September 2026. These figures are GitHub's and are not in the data file."
+ ],
+ "caveats": [
+  "A download is not a person and not an install by a person. One build on a clean machine can fetch hundreds of package files; a cached install fetches none.",
+  "Build servers, mirrors and bots have always been in the count. The series cannot say which kind of client a download came from, or how many clients there are.",
+  "A change in caching (a popular tool that stops reusing a cache, or disposable build machines replacing long-lived ones) raises the count with no change in the amount of software written.",
+  "One large actor fetching many packages could produce a rise of this size. The package check shows the rise is not confined to a few packages; it does not show how many actors are behind it, because the 60 packages are about 4% of all downloads and the count carries no client information.",
+  "The weekend ratio shows that the downloads added since 2025 are less tied to the working week than earlier traffic. It does not identify them as coding agents, cloud sandboxes, hobby projects or a machine that runs every day; each would move the ratio the same way.",
+  "No announcement of a change in how npm counts downloads was found in npm's documentation, the archived npm blog or a web search on 15 December 2026. The absence of an announcement is not proof that nothing changed.",
+  "The API returns zero for some days: 10 January to 26 February 2015, and 13 single days between 2020 and 2025, nine of them in April to July 2025. Totals for those months and for the year 2025 are therefore slightly low. November 2023 has one zero day; no other November has any. January to November 2026 has none.",
+  "The list of most depended-upon packages dates from 2019 and favours older packages; the 30 named packages were chosen by hand. Neither is a random sample of the registry.",
+  "Other published totals for npm differ from this series; this one is the registry's own public API and nothing else."
+ ],
+ "columns": [
+  {
+   "name": "id",
+   "type": "id",
+   "description": "Series and date, or package and month."
+  },
+  {
+   "name": "series",
+   "type": "string",
+   "description": "registry_daily: one day, all packages. package_monthly: one package, one calendar month."
+  },
+  {
+   "name": "date",
+   "type": "date",
+   "description": "The UTC day, or the first day of the month."
+  },
+  {
+   "name": "period_end",
+   "type": "date",
+   "description": "The same day for daily rows; the last day of the month for package rows."
+  },
+  {
+   "name": "package",
+   "type": "string",
+   "description": "npm package name; empty for registry rows."
+  },
+  {
+   "name": "package_list",
+   "type": "string",
+   "description": "depended_upon_top30: first 30 entries of the 2019 most depended-upon list. named: the 30 packages named in advance."
+  },
+  {
+   "name": "downloads",
+   "type": "int",
+   "description": "Package files served in the period, as returned by the API."
+  },
+  {
+   "name": "weekday",
+   "type": "string",
+   "description": "Day of the week, daily rows only."
+  },
+  {
+   "name": "is_weekend",
+   "type": "bool",
+   "description": "1 for Saturday and Sunday, daily rows only."
+  },
+  {
+   "name": "zero_days",
+   "type": "int",
+   "description": "Days in the period for which the API returned zero."
+  },
+  {
+   "name": "pulled_at_utc",
+   "type": "string",
+   "description": "When the response was received."
+  },
+  {
+   "name": "source_url",
+   "type": "url",
+   "description": "The API request that returned the row."
+  }
+ ],
+ "sources": [
+  {
+   "name": "npm downloads API",
+   "url": "https://api.npmjs.org/downloads/range/2026-11-01:2026-11-30",
+   "used_for": "All counts",
+   "terms": "npm open source terms"
+  },
+  {
+   "name": "npm registry documentation, package download counts",
+   "url": "https://github.com/npm/registry/blob/main/docs/download-counts.md",
+   "used_for": "Endpoint, limits, earliest date",
+   "terms": "Public documentation"
+  },
+  {
+   "name": "npm blog (archive), numeric precision matters: how npm download counts work, 22 July 2014",
+   "url": "https://blog.npmjs.org/post/92574016600/numeric-precision-matters-how-npm-download-counts-work.html",
+   "used_for": "What counts as a download",
+   "terms": "Public blog"
+  },
+  {
+   "name": "npm rank, top 1000 most depended-upon packages, 16 August 2019",
+   "url": "https://gist.github.com/anvaka/8e8fa57c7ee1350e3491",
+   "used_for": "First 30 entries of the package list",
+   "terms": "Public gist"
+  },
+  {
+   "name": "GitHub Octoverse 2025",
+   "url": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/",
+   "used_for": "Developer count, October 2025",
+   "terms": "Public report"
+  },
+  {
+   "name": "GitHub Octoverse 2026",
+   "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+   "used_for": "Developer count and TypeScript contributor growth, October 2026",
+   "terms": "Public report"
+  }
+ ],
+ "licence": "Free to use with a link to this page.",
+ "changelog": [
+  {
+   "version": "1.0",
+   "date": "2026-12-15",
+   "note": "First release."
+  }
+ ]
+}
