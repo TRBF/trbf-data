@@ -17,6 +17,23 @@
   "metadata": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/dataset.json"
  },
  {
+  "slug": "eu-us-ai-laws-2025-26",
+  "title": "AI laws passed in 2026: American states and the European Union",
+  "headline": "The EU passed one AI law this year. American states passed 114.",
+  "summary": "2,261 AI-related bills and resolutions from the 2025 and 2026 sessions of US state legislatures, the EU legal acts of 2024 to 2026 that name AI, and the status of national AI laws in 29 European countries. 114 state AI laws were signed in 2026, in 28 states; 43 of them put a duty on private companies about an AI system.",
+  "topic": "AI regulation",
+  "geography": "United States and Europe",
+  "period": "2025–2026",
+  "rows": 2304,
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/eu-us-ai-laws-2025-26/",
+  "csv": "https://trbf.github.io/trbf-data/eu-us-ai-laws-2025-26/data.csv",
+  "json": "https://trbf.github.io/trbf-data/eu-us-ai-laws-2025-26/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/eu-us-ai-laws-2025-26/dataset.json"
+ },
+ {
   "slug": "github-ai-coauthored-commits-2025-26",
   "title": "Public GitHub commits that name an AI tool as co-author, January 2025 to November 2026",
   "headline": "One in six public commits names Claude as co-author. A year ago: one in 126.",
