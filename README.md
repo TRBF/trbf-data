@@ -6,6 +6,7 @@ Site: https://trbf.github.io/trbf-data/
 
 | Dataset | Rows | Updated | Page | Data |
 |---|---|---|---|---|
+| What the Hugging Face models of 2026 are built on: every declared parent model, with family and origin | 45,073 | 2026-12-22 | [page](https://trbf.github.io/trbf-data/world-open-model-parents-2026/) | [csv](world-open-model-parents-2026/data.csv) · [json](world-open-model-parents-2026/data.json) · [metadata](world-open-model-parents-2026/dataset.json) |
 | Who funds each European country's big rounds: home or foreign investors, 2024–26 | 7,169 | 2026-12-20 | [page](https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/) | [csv](europe-domestic-investors-2024-26/data.csv) · [json](europe-domestic-investors-2024-26/data.json) · [metadata](europe-domestic-investors-2024-26/dataset.json) |
 | Downloads of the 30,000 most downloaded models on Hugging Face, with origin, December 2026 | 30,000 | 2026-12-19 | [page](https://trbf.github.io/trbf-data/europe-open-model-downloads-2026/) | [csv](europe-open-model-downloads-2026/data.csv) · [json](europe-open-model-downloads-2026/data.json) · [metadata](europe-open-model-downloads-2026/dataset.json) |
 | AI laws passed in 2026: American states and the European Union | 2,304 | 2026-12-16 | [page](https://trbf.github.io/trbf-data/eu-us-ai-laws-2025-26/) | [csv](eu-us-ai-laws-2025-26/data.csv) · [json](eu-us-ai-laws-2025-26/data.json) · [metadata](eu-us-ai-laws-2025-26/dataset.json) |

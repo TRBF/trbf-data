@@ -1,5 +1,22 @@
 [
  {
+  "slug": "world-open-model-parents-2026",
+  "title": "What the Hugging Face models of 2026 are built on: every declared parent model, with family and origin",
+  "headline": "Open-source AI has a capital. Alibaba built it.",
+  "summary": "Every public model created on the Hugging Face Hub from 1 January to 15 December 2026 was read: 1,084,066 models. 359,831 of them declare a parent model. This table has one row for each of the 45,073 parents they name, with the number of children, the accounts behind them, the family and the country where the base started. 37.6% of the children stand on a Qwen model, 8.1% on Gemma, 6.4% on Llama and 2.0% on Mistral.",
+  "topic": "Open AI models",
+  "geography": "World, with European origin marked",
+  "period": "January–December 2026",
+  "rows": 45073,
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/world-open-model-parents-2026/",
+  "csv": "https://trbf.github.io/trbf-data/world-open-model-parents-2026/data.csv",
+  "json": "https://trbf.github.io/trbf-data/world-open-model-parents-2026/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/world-open-model-parents-2026/dataset.json"
+ },
+ {
   "slug": "europe-domestic-investors-2024-26",
   "title": "Who funds each European country's big rounds: home or foreign investors, 2024–26",
   "headline": "Swiss money starts Swiss startups. Someone else scales them.",
