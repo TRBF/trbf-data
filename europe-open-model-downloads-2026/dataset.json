@@ -1,0 +1,319 @@
+{
+ "slug": "europe-open-model-downloads-2026",
+ "title": "Downloads of the 30,000 most downloaded models on Hugging Face, with origin, December 2026",
+ "headline": "One tiny model outweighs <em>every Mistral model, eight times over.</em>",
+ "summary": "The 30,000 most downloaded models on the Hugging Face Hub in the 30 days to 17 December 2026, 2.93bn downloads, each with its model family and the country its project started in. The most downloaded, all-MiniLM-L6-v2, has 22.7 million parameters and 146.6M downloads; the 709 models named after or built on a Mistral model have 18.3M together.",
+ "card": "Every model with its downloads, family, parameter count and origin country.",
+ "topic": "Open AI models",
+ "geography": "World, with European origin marked",
+ "period": "November–December 2026",
+ "published": "2026-12-17",
+ "updated": "2026-12-19",
+ "version": "1.0",
+ "stats": [
+  {
+   "value": "146.6M",
+   "label": "downloads in 30 days of all-MiniLM-L6-v2, 22.7M parameters"
+  },
+  {
+   "value": "18.3M",
+   "label": "downloads of all 709 Mistral-family models together"
+  },
+  {
+   "value": "16.5%",
+   "label": "of downloads go to models that started in Europe, a floor"
+  }
+ ],
+ "image": {
+  "file": "image.png",
+  "alt": "A dark field of lights, one for each of the 30,000 most downloaded models on Hugging Face with a published size: model size runs left to right, downloads run upwards. Models that started in Europe are lit yellow. The highest light is all-MiniLM-L6-v2 at 146.6M downloads; Mistral's top model sits low on the right at 1.5M."
+ },
+ "summary_table": {
+  "file": "summary.csv",
+  "title": "Downloads by country of origin",
+  "columns": [
+   {
+    "key": "origin",
+    "label": "Origin"
+   },
+   {
+    "key": "models",
+    "label": "Models",
+    "fmt": "int"
+   },
+   {
+    "key": "downloads_30d",
+    "label": "Downloads, 30 days",
+    "fmt": "int"
+   },
+   {
+    "key": "share_pct",
+    "label": "Share",
+    "fmt": "pct"
+   },
+   {
+    "key": "largest_project",
+    "label": "Largest project"
+   }
+  ],
+  "note": "Shares are of all downloads in the list. Rows without an origin are in `not assigned`, so every country share is a floor."
+ },
+ "table": {
+  "placeholder": "Search model, uploader, project…",
+  "search": [
+   "id",
+   "uploader",
+   "origin_project",
+   "families"
+  ],
+  "filter": {
+   "key": "origin_country",
+   "all": "All origins"
+  },
+  "sort": {
+   "key": "downloads_30d",
+   "dir": "desc"
+  },
+  "page": 100,
+  "columns": [
+   {
+    "key": "id",
+    "label": "Model",
+    "type": "text",
+    "link": "source_url",
+    "sub": "origin_note"
+   },
+   {
+    "key": "downloads_30d",
+    "label": "Downloads, 30 days",
+    "type": "int"
+   },
+   {
+    "key": "parameters",
+    "label": "Parameters",
+    "type": "int"
+   },
+   {
+    "key": "origin_project",
+    "label": "Project",
+    "type": "text"
+   },
+   {
+    "key": "origin_country",
+    "label": "Origin",
+    "type": "tag"
+   },
+   {
+    "key": "origin_basis",
+    "label": "Basis",
+    "type": "tag"
+   },
+   {
+    "key": "origin_in_europe",
+    "label": "Europe",
+    "type": "flag"
+   }
+  ]
+ },
+ "method": [
+  "The list is the Hub API's own ranking: `https://huggingface.co/api/models?sort=downloads`, first 30,000 models, pulled on 17 December 2026 at 02:03 UTC. `downloads_30d` is the Hub's rolling 30-day count. The same list was pulled on 15 December; that figure is kept in its own column for the 29,429 models in both pulls.",
+  "A model belongs to a family when its id or a parent it declares matches the family's names. Mistral: mistral, mixtral, codestral, devstral, pixtral, voxtral, ministral, magistral, mathstral. That counts re-uploads and fine-tunes by anyone: 709 models, 18.3M. Mistral's own account alone has 8.7M. The same rule gives Llama 31.7M, DeepSeek 49.6M, Qwen 631.5M, and Sentence Transformers with its cross-encoders 278.2M. The headline ratio uses the widest Mistral count: 8.03.",
+  "Origin is the country where the organisation, lab or person that publishes the model was based when it started publishing. Labelled accounts carry that label on every row. An account is a derivative account when at least 80% of its downloads sit on rows whose declared parent belongs to another account, or when its model cards say its files are conversions; its rows, and the rows of accounts without a label, follow the declared parent and then the family named in the id. Rows that resolve to nothing are `not assigned`.",
+  "Europe is the EU, the EFTA states and the United Kingdom. European-origin rows have 483.1M of 2.93bn downloads, 16.5% of all and 18.2% of the downloads with an origin. Sentence Transformers is 58.0% of the European figure; without it Europe has 6.9%.",
+  "all-MiniLM-L6-v2 is published by Sentence Transformers, a project Nils Reimers and Iryna Gurevych started at the UKP Lab of TU Darmstadt in 2019. This checkpoint was trained in July 2021 during a Hugging Face community week, on Google hardware, from a six-layer copy of Microsoft's MiniLM. The project has been maintained by Hugging Face since October 2025. It is labelled DE because the project started there; under a rule that follows the starting weights it would go to Microsoft.",
+  "Checks that do not depend on automated pulls: the model is first in the list by all-time downloads (4.43bn) and number 22 by likes; the best-placed model of Mistral's account is number 36 by likes. Among models with a published parameter count (75% of downloads), those under 1bn parameters have 1.20bn downloads and those at or above 1bn have 1.01bn."
+ ],
+ "caveats": [
+  "A download is a file request, not a user. The count includes automated pulls by pipelines, test systems and libraries that fetch a default model. An embedding model is fetched by every retrieval pipeline that uses it; large chat models are mostly used through paid APIs, and that use is not counted. Mistral's API use is not in these figures.",
+  "By two other measures Mistral is ahead: its account's models have more likes in total, and about ten times as many new models in 2026 declare a Mistral model as parent as declare all-MiniLM-L6-v2.",
+  "Family matching reads names and declared parents only. A fine-tune of a fine-tune that carries neither is missed, so family totals are floors. The ratio to the Mistral family is 8.03 on 17 December and 8.13 on 15 December; it can move below 8.",
+  "Origins were checked on a primary page for the accounts where `origin_confirmed` is 1. The others carry the note not confirmed from a source. 9.7% of downloads have no origin. Country shares are floors.",
+  "The 80% line for derivative accounts is a judgement. The Sentence Transformers account is below it at 68%, because the Hub records its top model as derived from a personal upload of the starting weights.",
+  "The list stops at 30,000 models; the smallest has about 2,100 downloads. Models below that are not counted in any total."
+ ],
+ "columns": [
+  {
+   "name": "id",
+   "type": "id",
+   "description": "Model id on the Hugging Face Hub.",
+   "required": true
+  },
+  {
+   "name": "uploader",
+   "type": "string",
+   "description": "Account that publishes the model.",
+   "required": true
+  },
+  {
+   "name": "created",
+   "type": "date",
+   "description": "Date the repository was created."
+  },
+  {
+   "name": "downloads_30d",
+   "type": "int",
+   "description": "Downloads in the 30 days to 17 December 2026.",
+   "required": true
+  },
+  {
+   "name": "downloads_30d_on_2026_12_15",
+   "type": "int",
+   "description": "The same count in the pull of 15 December 2026; empty when the model was not in that list."
+  },
+  {
+   "name": "downloads_all_time",
+   "type": "int",
+   "description": "Downloads since the repository was created."
+  },
+  {
+   "name": "likes",
+   "type": "int",
+   "description": "Likes on the Hub."
+  },
+  {
+   "name": "parameters",
+   "type": "int",
+   "description": "Parameter count from the safetensors or GGUF metadata; empty when the Hub publishes none."
+  },
+  {
+   "name": "relation",
+   "type": "string",
+   "description": "Relation to the parent as recorded by the Hub: `quantized`, `finetune`, `adapter`, `merge`, or empty."
+  },
+  {
+   "name": "parents",
+   "type": "list",
+   "description": "Parent models the row declares."
+  },
+  {
+   "name": "pipeline_tag",
+   "type": "string",
+   "description": "Task tag."
+  },
+  {
+   "name": "library",
+   "type": "string",
+   "description": "Library tag."
+  },
+  {
+   "name": "licence",
+   "type": "string",
+   "description": "Licence tag."
+  },
+  {
+   "name": "families",
+   "type": "list",
+   "description": "Families the row belongs to by name or declared parent: `mistral`, `llama`, `qwen`, `deepseek`, `gemma`, `sentence-transformers`."
+  },
+  {
+   "name": "uploader_class",
+   "type": "enum",
+   "description": "`builder` or `derivative`; see the method.",
+   "required": true,
+   "values": [
+    "builder",
+    "derivative"
+   ]
+  },
+  {
+   "name": "origin_project",
+   "type": "string",
+   "description": "Labelled account or project the origin comes from."
+  },
+  {
+   "name": "origin_country",
+   "type": "country",
+   "description": "Country where that project started; empty when not assigned."
+  },
+  {
+   "name": "origin_city",
+   "type": "string",
+   "description": "City, where known."
+  },
+  {
+   "name": "origin_basis",
+   "type": "enum",
+   "description": "How the origin was set.",
+   "required": true,
+   "values": [
+    "uploader",
+    "parent",
+    "family name",
+    "not assigned",
+    "repackaged, origin not assigned"
+   ]
+  },
+  {
+   "name": "origin_in_europe",
+   "type": "flag",
+   "description": "1 when the origin is in the EU, EFTA or the United Kingdom."
+  },
+  {
+   "name": "origin_confirmed",
+   "type": "flag",
+   "description": "1 when the place is printed on the page in `origin_source_url`."
+  },
+  {
+   "name": "origin_note",
+   "type": "string",
+   "description": "Basis of the label in words."
+  },
+  {
+   "name": "origin_source_url",
+   "type": "url",
+   "description": "Page the origin label rests on."
+  },
+  {
+   "name": "source_url",
+   "type": "url",
+   "description": "The model's page on the Hub.",
+   "required": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hugging Face Hub API",
+   "url": "https://huggingface.co/api/models?sort=downloads",
+   "used_for": "Downloads, likes, parents, parameter counts",
+   "terms": "Public API; facts only"
+  },
+  {
+   "name": "Hugging Face, Sentence Transformers is joining Hugging Face",
+   "url": "https://huggingface.co/blog/sentence-transformers-joins-hf",
+   "used_for": "Origin and maintainers of Sentence Transformers",
+   "terms": "Public page"
+  },
+  {
+   "name": "Model card of all-MiniLM-L6-v2",
+   "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+   "used_for": "How and from what the checkpoint was trained",
+   "terms": "Public page"
+  },
+  {
+   "name": "Reimers and Gurevych, Sentence-BERT, EMNLP 2019",
+   "url": "https://arxiv.org/abs/1908.10084",
+   "used_for": "Origin of the project",
+   "terms": "Public paper"
+  },
+  {
+   "name": "Mistral AI, Series C announcement",
+   "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai",
+   "used_for": "EUR 1.7bn round of September 2025",
+   "terms": "Public page"
+  },
+  {
+   "name": "Orrick, Mistral Series D notice",
+   "url": "https://www.orrick.com/en/News/2026/09/Orrick-Advises-Mistral-in-its-3B-Series-D-at-21B-Post-Money-Valuation",
+   "used_for": "EUR 3bn round of September 2026; Paris headquarters",
+   "terms": "Public page"
+  }
+ ],
+ "licence": "Free to use with a link to this page.",
+ "changelog": [
+  {
+   "version": "1.0",
+   "date": "2026-12-17",
+   "note": "First release."
+  }
+ ]
+}

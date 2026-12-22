@@ -86,17 +86,17 @@ def size(p):
     return f'{n / 1e6:.1f} MB' if n >= 1e6 else f'{max(1, round(n / 1e3))} KB'
 
 HEAD = '''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#050607">
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website">{og}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d0d0d'/%3E%3Ccircle cx='8' cy='8' r='3.5' fill='%23f4f4f2'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23050607'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%23ffe11a'/%3E%3Ccircle cx='7.4' cy='7.2' r='1.6' fill='%23fffbe0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{up}assets/style.css">{extra}
-</head><body><div class="wrap">
-<nav class="top"><a class="home" href="{up}">trbf-data</a><span><a href="{up}#format">Format</a><a href="{up}datasets.json">Catalogue</a><a href="''' + REPO + '''">GitHub</a></span></nav>
+</head><body>{open}
 '''
+NAV = '<nav class="top"><a class="home" href="{up}"><i class="lamp"></i>TRBF-DATA</a><span><a href="{up}#format">Format</a><a href="{up}datasets.json">Catalogue</a><a href="' + REPO + '">GitHub</a></span></nav>\n'
 FOOT = '<div class="foot"><span>' + AUTHOR + '</span><span>Built {built} · <a href="' + REPO + '">github.com/TRBF/trbf-data</a></span></div>\n</div>{script}</body></html>\n'
 
 def summary_table(d, meta):
@@ -127,7 +127,7 @@ def page(d, meta, built):
           'version': meta['version'], 'temporalCoverage': meta['period'], 'spatialCoverage': meta['geography'],
           'distribution': [{'@type': 'DataDownload', 'encodingFormat': f, 'contentUrl': url + n} for f, n in (('text/csv', 'data.csv'), ('application/json', 'data.json'))]}
     extra = '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
-    h = HEAD.format(title=e(meta['title']), desc=e(meta['summary']), up='../', extra=extra,
+    h = HEAD.format(title=e(meta['title']), desc=e(meta['summary']), up='../', extra=extra, open='<div class="wrap">' + NAV.format(up='../'),
                     og=f'<meta property="og:image" content="{url}{meta["image"]["file"]}"><meta property="og:url" content="{url}">')
     h += f'<header class="hero"><div class="kicker">{e(meta["topic"])} · {e(meta["geography"])} · {e(meta["period"])}</div>\n<h1>{md(meta["headline"]).replace("&lt;em&gt;", "<em>").replace("&lt;/em&gt;", "</em>")}</h1>\n<p class="sub">{md(meta["summary"])}</p>\n'
     h += f'<div class="meta"><span>Rows <b>{meta["rows"]:,}</b></span><span>Published <b>{meta["published"]}</b></span><span>Updated <b>{meta["updated"]}</b></span><span>Version <b>{meta["version"]}</b></span><span>Sources <b>{len(meta["sources"])}</b></span></div></header>\n'
@@ -184,16 +184,32 @@ Rules for `data.csv`:
 To add a dataset: create the folder, add `data.csv`, `image.png` and `dataset.json` (copy one from an existing folder), run `python3 build.py`.
 '''
 
+def is_dark(p):
+    """True when the post image is a dark canvas; only those are shown on the index."""
+    try:
+        from PIL import Image
+        im = Image.open(p).convert('L').resize((32, 40))
+        return sum(im.tobytes()) / (32 * 40) < 70
+    except Exception:
+        return False
+
 def index(metas, built):
-    h = HEAD.format(title='trbf-data: the data behind the posts', desc=f'Datasets behind {AUTHOR}\'s data posts. A source on every row, the method written out, one format everywhere.', up='', extra='', og=f'<meta property="og:url" content="{BASE}">')
+    h = HEAD.format(title='trbf-data: the data behind the posts', desc=f'Datasets behind {AUTHOR}\'s data posts. A source on every row, the method written out, one format everywhere.', up='', extra='', og=f'<meta property="og:url" content="{BASE}">', open='')
     total = sum(m['rows'] for m in metas)
-    h += f'<header class="hero"><div class="kicker">Open data · {len(metas)} datasets · {total:,} rows</div>\n<h1>The data behind <em>the posts.</em></h1>\n<p class="sub">Each chart I post comes from a table you can download and check. A source on every row, the method and its weak points written out, and the same format in every folder.</p></header>\n'
-    h += '<section><h2>Datasets</h2><div class="cards">'
-    for m in metas:
-        h += f'<a class="card" href="{m["slug"]}/"><div class="thumb" style="background-image:url({m["slug"]}/{m["image"]["file"]})"></div><div class="b"><div class="kicker">{e(m["topic"])} · {e(m["geography"])} · {e(m["period"])}</div><h3>{re.sub("</?em>", "", e(m["headline"]).replace("&lt;", "<").replace("&gt;", ">"))}</h3><p>{e(m["title"])}. {e(m["card"])}</p><div class="meta"><span><b>{m["rows"]:,}</b> rows</span><span>v<b>{m["version"]}</b></span><span>updated <b>{m["updated"]}</b></span></div></div></a>'
-    h += '</div></section>\n'
-    h += '<section id="format"><h2>Format</h2><div class="three"><div><h3>Same files in every folder</h3><p><code>data.csv</code>, <code>data.json</code>, <code>dataset.json</code>, <code>image.png</code> and a page. Know one dataset and you know them all.</p></div><div><h3>Same conventions in every table</h3><p>An <code>id</code> first, ISO dates, ISO country codes, whole US dollars, 1/0 flags with empty for unknown, and a source URL on every row.</p></div><div><h3>Checked on every build</h3><p>A script validates each table against its column definitions before the pages are written. Changes get a version and a changelog line.</p></div></div>'
-    h += f'<div class="btns" style="margin-top:26px"><a class="btn" href="datasets.json">datasets.json<small>machine-readable catalogue</small></a><a class="btn" href="{REPO}#format">Full format rules</a></div></section>\n'
+    sources = sum(len(m['sources']) for m in metas)
+    h += '<div class="sky"><div class="wrap">' + NAV.format(up='')
+    h += f'<header class="hero"><div class="kicker">Open data · updated {metas[0]["updated"]}</div>\n<h1>Every number <em>has a row.</em></h1>\n<p class="sub">Each chart I post comes from a table you can download and check. A source on every row, the method and its weak points written out, the same format in every folder.</p>\n'
+    h += f'<div class="count-row"><div><b>{len(metas)}</b>datasets</div><div><b>{total:,}</b>rows</div><div><b>{sources}</b>sources named</div></div></header></div>\n<img class="horizon" src="assets/mountains.svg" alt=""></div>\n'
+    for i, m in enumerate(metas):
+        img = m['image']['file']
+        pic = is_dark(ROOT / m['slug'] / img)
+        head = e(m['headline']).replace('&lt;em&gt;', '<em>').replace('&lt;/em&gt;', '</em>')
+        if '<em>' not in head and '. ' in head:
+            first, rest = head.split('. ', 1); head = f'{first}. <em>{rest}</em>'
+        no = f'{len(metas) - i:02d}' + ('<i class="lamp" title="Latest"></i>' if i == 0 else '')
+        h += f'<a class="plate{" pic" if pic else ""}" href="{m["slug"]}/"><div class="wrap"><div class="no">{no}</div><div><div class="kicker">{e(m["topic"])} · {e(m["geography"])} · {e(m["period"])}</div><h3>{head}</h3><p>{e(m["title"])}. {e(m["card"])}</p><div class="meta"><span><b>{m["rows"]:,}</b> rows</span><span><b>{len(m["sources"])}</b> sources</span><span>updated <b>{m["updated"]}</b></span></div><span class="go">Open the data →</span></div>' + (f'<img src="{m["slug"]}/{img}" alt="{e(m["image"]["alt"])}" loading="lazy">' if pic else '') + '</div></a>\n'
+    h += '<div class="band"><div class="wrap"><section id="format" style="margin-top:0"><h2>Format</h2><div class="three"><div><h3>Same files in every folder</h3><p><code>data.csv</code>, <code>data.json</code>, <code>dataset.json</code>, <code>image.png</code> and a page. Know one dataset and you know them all.</p></div><div><h3>Same conventions in every table</h3><p>An <code>id</code> first, ISO dates, ISO country codes, whole US dollars, 1/0 flags with empty for unknown, and a source URL on every row.</p></div><div><h3>Checked on every build</h3><p>A script validates each table against its column definitions before the pages are written. Changes get a version and a changelog line.</p></div></div>'
+    h += f'<div class="btns" style="margin-top:30px"><a class="btn" href="datasets.json">datasets.json<small>machine-readable catalogue</small></a><a class="btn" href="{REPO}#format">Full format rules</a></div></section>\n'
     h += FOOT.format(built=built, script='')
     (ROOT / 'index.html').write_text(h, encoding='utf-8')
     cat = [{'slug': m['slug'], 'title': m['title'], 'headline': re.sub('</?em>', '', m['headline']), 'summary': m['summary'], 'topic': m['topic'], 'geography': m['geography'], 'period': m['period'], 'rows': m['rows'], 'published': m['published'], 'updated': m['updated'], 'version': m['version'],

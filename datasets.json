@@ -17,6 +17,23 @@
   "metadata": "https://trbf.github.io/trbf-data/europe-domestic-investors-2024-26/dataset.json"
  },
  {
+  "slug": "europe-open-model-downloads-2026",
+  "title": "Downloads of the 30,000 most downloaded models on Hugging Face, with origin, December 2026",
+  "headline": "One tiny model outweighs every Mistral model, eight times over.",
+  "summary": "The 30,000 most downloaded models on the Hugging Face Hub in the 30 days to 17 December 2026, 2.93bn downloads, each with its model family and the country its project started in. The most downloaded, all-MiniLM-L6-v2, has 22.7 million parameters and 146.6M downloads; the 709 models named after or built on a Mistral model have 18.3M together.",
+  "topic": "Open AI models",
+  "geography": "World, with European origin marked",
+  "period": "November–December 2026",
+  "rows": 30000,
+  "published": "2026-12-17",
+  "updated": "2026-12-19",
+  "version": "1.0",
+  "page": "https://trbf.github.io/trbf-data/europe-open-model-downloads-2026/",
+  "csv": "https://trbf.github.io/trbf-data/europe-open-model-downloads-2026/data.csv",
+  "json": "https://trbf.github.io/trbf-data/europe-open-model-downloads-2026/data.json",
+  "metadata": "https://trbf.github.io/trbf-data/europe-open-model-downloads-2026/dataset.json"
+ },
+ {
   "slug": "eu-us-ai-laws-2025-26",
   "title": "AI laws passed in 2026: American states and the European Union",
   "headline": "The EU passed one AI law this year. American states passed 114.",
